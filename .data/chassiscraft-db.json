@@ -1,0 +1,3530 @@
+{
+  "users": [
+    {
+      "_id": "6afc772decc9b8296588f9f4",
+      "fullName": "Meenakshi Sundaram (Super Admin)",
+      "mobile": "+91 98400 10001",
+      "email": "admin@chassiscraft.in",
+      "passwordHash": "$2b$12$.kACrjxdKY7ynCmGfpPnxOfwaQPz7.dNaYpdyUTed/IZ2RPyDP46i",
+      "district": "Chennai",
+      "accountType": "Platform Admin",
+      "role": "ADMIN",
+      "subRole": "SUPER_ADMIN",
+      "manufacturerId": null,
+      "emailVerified": true,
+      "consentAccepted": true,
+      "refreshTokens": [],
+      "isVerified": true,
+      "isDemo": true,
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.711Z",
+      "updatedAt": "2026-11-17T15:47:57.711Z"
+    },
+    {
+      "_id": "6afc772decc9b8296588f9f5",
+      "fullName": "Sundararajan V. (KYC Verifier)",
+      "mobile": "+91 98400 10002",
+      "email": "verifier@chassiscraft.in",
+      "passwordHash": "$2b$12$.kACrjxdKY7ynCmGfpPnxOfwaQPz7.dNaYpdyUTed/IZ2RPyDP46i",
+      "district": "Chennai",
+      "accountType": "Platform Admin",
+      "role": "ADMIN",
+      "subRole": "VERIFIER",
+      "manufacturerId": null,
+      "emailVerified": true,
+      "consentAccepted": true,
+      "refreshTokens": [],
+      "isVerified": true,
+      "isDemo": true,
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.711Z",
+      "updatedAt": "2026-11-17T15:47:57.711Z"
+    },
+    {
+      "_id": "6afc772decc9b8296588f9f6",
+      "fullName": "Kavitha R. (Dispute Support)",
+      "mobile": "+91 98400 10003",
+      "email": "support@chassiscraft.in",
+      "passwordHash": "$2b$12$.kACrjxdKY7ynCmGfpPnxOfwaQPz7.dNaYpdyUTed/IZ2RPyDP46i",
+      "district": "Chennai",
+      "accountType": "Platform Admin",
+      "role": "ADMIN",
+      "subRole": "SUPPORT",
+      "manufacturerId": null,
+      "emailVerified": true,
+      "consentAccepted": true,
+      "refreshTokens": [
+        "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2YWZjNzcyZGVjYzliODI5NjU4OGY5ZjYiLCJyb2xlIjoiQURNSU4iLCJzdWJSb2xlIjoiU1VQUE9SVCIsImVtYWlsIjoic3VwcG9ydEBjaGFzc2lzY3JhZnQuaW4iLCJmdWxsTmFtZSI6Ikthdml0aGEgUi4gKERpc3B1dGUgU3VwcG9ydCkiLCJkaXN0cmljdCI6IkNoZW5uYWkiLCJtYW51ZmFjdHVyZXJJZCI6bnVsbCwiYXNzaWduZWRQcm9qZWN0SWRzIjpbXSwiaWF0IjoxNzk0OTMwNTQ5LCJleHAiOjE3OTU1MzUzNDl9.OekC1TNcX8YM8LZud4u97pvFJLu6rCYEyIt3vyw27zg"
+      ],
+      "isVerified": true,
+      "isDemo": true,
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.711Z",
+      "updatedAt": "2026-11-17T15:49:09.719Z"
+    },
+    {
+      "_id": "6afc772decc9b8296588f9f7",
+      "fullName": "Nithya P. (Content Editor)",
+      "mobile": "+91 98400 10004",
+      "email": "editor@chassiscraft.in",
+      "passwordHash": "$2b$12$.kACrjxdKY7ynCmGfpPnxOfwaQPz7.dNaYpdyUTed/IZ2RPyDP46i",
+      "district": "Chennai",
+      "accountType": "Platform Admin",
+      "role": "ADMIN",
+      "subRole": "CONTENT_EDITOR",
+      "manufacturerId": null,
+      "emailVerified": true,
+      "consentAccepted": true,
+      "refreshTokens": [],
+      "isVerified": true,
+      "isDemo": true,
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.712Z",
+      "updatedAt": "2026-11-17T15:47:57.712Z"
+    },
+    {
+      "_id": "6afc772decc9b8296588f9f8",
+      "fullName": "Aravindhan Krishnamurthy",
+      "mobile": "+91 98422 45120",
+      "email": "customer@chassiscraft.in",
+      "passwordHash": "$2b$12$.kACrjxdKY7ynCmGfpPnxOfwaQPz7.dNaYpdyUTed/IZ2RPyDP46i",
+      "district": "Coimbatore",
+      "accountType": "Fleet Operator",
+      "role": "CUSTOMER",
+      "subRole": "FLEET_OPERATOR",
+      "manufacturerId": null,
+      "emailVerified": true,
+      "consentAccepted": true,
+      "refreshTokens": [
+        "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2YWZjNzcyZGVjYzliODI5NjU4OGY5ZjgiLCJyb2xlIjoiQ1VTVE9NRVIiLCJzdWJSb2xlIjoiRkxFRVRfT1BFUkFUT1IiLCJlbWFpbCI6ImN1c3RvbWVyQGNoYXNzaXNjcmFmdC5pbiIsImZ1bGxOYW1lIjoiQXJhdmluZGhhbiBLcmlzaG5hbXVydGh5IiwiZGlzdHJpY3QiOiJDb2ltYmF0b3JlIiwibWFudWZhY3R1cmVySWQiOm51bGwsImFzc2lnbmVkUHJvamVjdElkcyI6W10sImlhdCI6MTc5NDkzMDU0OSwiZXhwIjoxNzk1NTM1MzQ5fQ.VUUkmvMfexKkUyfgWRTB7Epst3vwvNNkwZX5zqqYJSQ",
+        "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2YWZjNzcyZGVjYzliODI5NjU4OGY5ZjgiLCJyb2xlIjoiQ1VTVE9NRVIiLCJzdWJSb2xlIjoiRkxFRVRfT1BFUkFUT1IiLCJlbWFpbCI6ImN1c3RvbWVyQGNoYXNzaXNjcmFmdC5pbiIsImZ1bGxOYW1lIjoiQXJhdmluZGhhbiBLcmlzaG5hbXVydGh5IiwiZGlzdHJpY3QiOiJDb2ltYmF0b3JlIiwibWFudWZhY3R1cmVySWQiOm51bGwsImFzc2lnbmVkUHJvamVjdElkcyI6W10sImlhdCI6MTc5NTI0NTg2NiwiZXhwIjoxNzk1ODUwNjY2fQ.oSWnU_TjNC5k4-cft2gdvNEH52K8OOx_kD8YsYOLvmA",
+        "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2YWZjNzcyZGVjYzliODI5NjU4OGY5ZjgiLCJyb2xlIjoiQ1VTVE9NRVIiLCJzdWJSb2xlIjoiRkxFRVRfT1BFUkFUT1IiLCJlbWFpbCI6ImN1c3RvbWVyQGNoYXNzaXNjcmFmdC5pbiIsImZ1bGxOYW1lIjoiQXJhdmluZGhhbiBLcmlzaG5hbXVydGh5IiwiZGlzdHJpY3QiOiJDb2ltYmF0b3JlIiwibWFudWZhY3R1cmVySWQiOm51bGwsImFzc2lnbmVkUHJvamVjdElkcyI6W10sImlhdCI6MTc5NTYyODc0OCwiZXhwIjoxNzk2MjMzNTQ4fQ.G2XQmYAVUI55BBkxwD7H42ZD6BT9ng7Hcg_kYygURZs"
+      ],
+      "isVerified": true,
+      "isDemo": true,
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.712Z",
+      "updatedAt": "2026-11-25T17:45:48.209Z"
+    },
+    {
+      "_id": "6afc772decc9b8296588f9f9",
+      "fullName": "Bharath Vidyalaya Trust",
+      "mobile": "+91 94431 88210",
+      "email": "transport@bharathvidyalaya.edu.in",
+      "passwordHash": "$2b$12$.kACrjxdKY7ynCmGfpPnxOfwaQPz7.dNaYpdyUTed/IZ2RPyDP46i",
+      "district": "Madurai",
+      "accountType": "School/Institution",
+      "role": "CUSTOMER",
+      "subRole": "SCHOOL_INSTITUTION",
+      "manufacturerId": null,
+      "emailVerified": true,
+      "consentAccepted": true,
+      "refreshTokens": [
+        "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2YWZjNzcyZGVjYzliODI5NjU4OGY5ZjkiLCJyb2xlIjoiQ1VTVE9NRVIiLCJzdWJSb2xlIjoiU0NIT09MX0lOU1RJVFVUSU9OIiwiZW1haWwiOiJ0cmFuc3BvcnRAYmhhcmF0aHZpZHlhbGF5YS5lZHUuaW4iLCJmdWxsTmFtZSI6IkJoYXJhdGggVmlkeWFsYXlhIFRydXN0IiwiZGlzdHJpY3QiOiJNYWR1cmFpIiwibWFudWZhY3R1cmVySWQiOm51bGwsImFzc2lnbmVkUHJvamVjdElkcyI6W10sImlhdCI6MTc5NTYyODc0OCwiZXhwIjoxNzk2MjMzNTQ4fQ.o9tcw676YgRYxBXdh1pJs48Q6I6fm9B5mGnDicGmJ3I"
+      ],
+      "isVerified": true,
+      "isDemo": true,
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.712Z",
+      "updatedAt": "2026-11-25T17:45:48.670Z"
+    },
+    {
+      "_id": "6afc772decc9b8296588f9fa",
+      "fullName": "Senthilnathan Rajendran (Owner)",
+      "mobile": "+91 98430 77812",
+      "email": "manufacturer@chassiscraft.in",
+      "passwordHash": "$2b$12$.kACrjxdKY7ynCmGfpPnxOfwaQPz7.dNaYpdyUTed/IZ2RPyDP46i",
+      "district": "Karur",
+      "accountType": "Workshop",
+      "role": "MANUFACTURER",
+      "subRole": "OWNER",
+      "manufacturerId": "6afc772decc9b8296588fa03",
+      "emailVerified": true,
+      "consentAccepted": true,
+      "refreshTokens": [
+        "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2YWZjNzcyZGVjYzliODI5NjU4OGY5ZmEiLCJyb2xlIjoiTUFOVUZBQ1RVUkVSIiwic3ViUm9sZSI6Ik9XTkVSIiwiZW1haWwiOiJtYW51ZmFjdHVyZXJAY2hhc3Npc2NyYWZ0LmluIiwiZnVsbE5hbWUiOiJTZW50aGlsbmF0aGFuIFJhamVuZHJhbiAoT3duZXIpIiwiZGlzdHJpY3QiOiJLYXJ1ciIsIm1hbnVmYWN0dXJlcklkIjoiNmFmYzc3MmRlY2M5YjgyOTY1ODhmYTAzIiwiYXNzaWduZWRQcm9qZWN0SWRzIjpbXSwiaWF0IjoxNzk1NjI3MDk3LCJleHAiOjE3OTYyMzE4OTd9.ZOrG3cRIdOBc3t5Z9b9eC3pXMBWGnlFwoHYMtnpOkPo"
+      ],
+      "isVerified": true,
+      "isDemo": true,
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.712Z",
+      "updatedAt": "2026-11-25T17:18:17.530Z"
+    },
+    {
+      "_id": "6afc772decc9b8296588f9fb",
+      "fullName": "Gopinath M. (Project Manager)",
+      "mobile": "+91 98430 77813",
+      "email": "pm.karur@chassiscraft.in",
+      "passwordHash": "$2b$12$.kACrjxdKY7ynCmGfpPnxOfwaQPz7.dNaYpdyUTed/IZ2RPyDP46i",
+      "district": "Karur",
+      "accountType": "Workshop",
+      "role": "MANUFACTURER",
+      "subRole": "PROJECT_MANAGER",
+      "manufacturerId": "6afc772decc9b8296588fa03",
+      "emailVerified": true,
+      "consentAccepted": true,
+      "refreshTokens": [
+        "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2YWZjNzcyZGVjYzliODI5NjU4OGY5ZmIiLCJyb2xlIjoiTUFOVUZBQ1RVUkVSIiwic3ViUm9sZSI6IlBST0pFQ1RfTUFOQUdFUiIsImVtYWlsIjoicG0ua2FydXJAY2hhc3Npc2NyYWZ0LmluIiwiZnVsbE5hbWUiOiJHb3BpbmF0aCBNLiAoUHJvamVjdCBNYW5hZ2VyKSIsImRpc3RyaWN0IjoiS2FydXIiLCJtYW51ZmFjdHVyZXJJZCI6IjZhZmM3NzJkZWNjOWI4Mjk2NTg4ZmEwMyIsImFzc2lnbmVkUHJvamVjdElkcyI6W10sImlhdCI6MTc5NDkzMDU0OSwiZXhwIjoxNzk1NTM1MzQ5fQ.M-txXm_wG7NGpVFecAuS6TTl_-l3ot48sRN-EeKq0oI",
+        "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2YWZjNzcyZGVjYzliODI5NjU4OGY5ZmIiLCJyb2xlIjoiTUFOVUZBQ1RVUkVSIiwic3ViUm9sZSI6IlBST0pFQ1RfTUFOQUdFUiIsImVtYWlsIjoicG0ua2FydXJAY2hhc3Npc2NyYWZ0LmluIiwiZnVsbE5hbWUiOiJHb3BpbmF0aCBNLiAoUHJvamVjdCBNYW5hZ2VyKSIsImRpc3RyaWN0IjoiS2FydXIiLCJtYW51ZmFjdHVyZXJJZCI6IjZhZmM3NzJkZWNjOWI4Mjk2NTg4ZmEwMyIsImFzc2lnbmVkUHJvamVjdElkcyI6W10sImlhdCI6MTc5NTYyNzA5NywiZXhwIjoxNzk2MjMxODk3fQ.GByWCqtKIvQyxcPR_WGMVCXQz412Kzn2NICU2wDug0Y"
+      ],
+      "isVerified": true,
+      "isDemo": true,
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.712Z",
+      "updatedAt": "2026-11-25T17:18:17.549Z"
+    },
+    {
+      "_id": "6afc772decc9b8296588f9fc",
+      "fullName": "Elangovan M. (Shop-Floor Supervisor)",
+      "mobile": "+91 98430 77814",
+      "email": "supervisor.karur@chassiscraft.in",
+      "passwordHash": "$2b$12$.kACrjxdKY7ynCmGfpPnxOfwaQPz7.dNaYpdyUTed/IZ2RPyDP46i",
+      "district": "Karur",
+      "accountType": "Workshop",
+      "role": "MANUFACTURER",
+      "subRole": "SUPERVISOR",
+      "manufacturerId": "6afc772decc9b8296588fa03",
+      "assignedProjectIds": [
+        "6afc772decc9b8296588fa09"
+      ],
+      "emailVerified": true,
+      "consentAccepted": true,
+      "refreshTokens": [
+        "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2YWZjNzcyZGVjYzliODI5NjU4OGY5ZmMiLCJyb2xlIjoiTUFOVUZBQ1RVUkVSIiwic3ViUm9sZSI6IlNVUEVSVklTT1IiLCJlbWFpbCI6InN1cGVydmlzb3Iua2FydXJAY2hhc3Npc2NyYWZ0LmluIiwiZnVsbE5hbWUiOiJFbGFuZ292YW4gTS4gKFNob3AtRmxvb3IgU3VwZXJ2aXNvcikiLCJkaXN0cmljdCI6IkthcnVyIiwibWFudWZhY3R1cmVySWQiOiI2YWZjNzcyZGVjYzliODI5NjU4OGZhMDMiLCJhc3NpZ25lZFByb2plY3RJZHMiOlsiNmFmYzc3MmRlY2M5YjgyOTY1ODhmYTA5Il0sImlhdCI6MTc5NTYyNzA5NywiZXhwIjoxNzk2MjMxODk3fQ.hhUmDAB1gXj0jL5yIwTQu_Mzc4R5rM06HarUsPiU9So",
+        "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2YWZjNzcyZGVjYzliODI5NjU4OGY5ZmMiLCJyb2xlIjoiTUFOVUZBQ1RVUkVSIiwic3ViUm9sZSI6IlNVUEVSVklTT1IiLCJlbWFpbCI6InN1cGVydmlzb3Iua2FydXJAY2hhc3Npc2NyYWZ0LmluIiwiZnVsbE5hbWUiOiJFbGFuZ292YW4gTS4gKFNob3AtRmxvb3IgU3VwZXJ2aXNvcikiLCJkaXN0cmljdCI6IkthcnVyIiwibWFudWZhY3R1cmVySWQiOiI2YWZjNzcyZGVjYzliODI5NjU4OGZhMDMiLCJhc3NpZ25lZFByb2plY3RJZHMiOlsiNmFmYzc3MmRlY2M5YjgyOTY1ODhmYTA5Il0sImlhdCI6MTc5NTYyODc0OSwiZXhwIjoxNzk2MjMzNTQ5fQ.eyYvM5rF8hCwE8Vdr3772IQG_JbzBSaSugGxB17zA-k"
+      ],
+      "isVerified": true,
+      "isDemo": true,
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.712Z",
+      "updatedAt": "2026-11-25T17:45:49.181Z"
+    },
+    {
+      "_id": "6afc772decc9b8296588f9fd",
+      "fullName": "Subramanian K. (Accountant)",
+      "mobile": "+91 98430 77815",
+      "email": "accounts.karur@chassiscraft.in",
+      "passwordHash": "$2b$12$.kACrjxdKY7ynCmGfpPnxOfwaQPz7.dNaYpdyUTed/IZ2RPyDP46i",
+      "district": "Karur",
+      "accountType": "Workshop",
+      "role": "MANUFACTURER",
+      "subRole": "ACCOUNTANT",
+      "manufacturerId": "6afc772decc9b8296588fa03",
+      "emailVerified": true,
+      "consentAccepted": true,
+      "refreshTokens": [
+        "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2YWZjNzcyZGVjYzliODI5NjU4OGY5ZmQiLCJyb2xlIjoiTUFOVUZBQ1RVUkVSIiwic3ViUm9sZSI6IkFDQ09VTlRBTlQiLCJlbWFpbCI6ImFjY291bnRzLmthcnVyQGNoYXNzaXNjcmFmdC5pbiIsImZ1bGxOYW1lIjoiU3VicmFtYW5pYW4gSy4gKEFjY291bnRhbnQpIiwiZGlzdHJpY3QiOiJLYXJ1ciIsIm1hbnVmYWN0dXJlcklkIjoiNmFmYzc3MmRlY2M5YjgyOTY1ODhmYTAzIiwiYXNzaWduZWRQcm9qZWN0SWRzIjpbXSwiaWF0IjoxNzk1NjI3MDk3LCJleHAiOjE3OTYyMzE4OTd9.SoLjqMkG2A22JASqN85gJkx_nvYYTm53Di3gjgNxPFM"
+      ],
+      "isVerified": true,
+      "isDemo": true,
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.712Z",
+      "updatedAt": "2026-11-25T17:18:17.567Z"
+    },
+    {
+      "_id": "6afc772decc9b8296588f9fe",
+      "fullName": "Palanisamy Vellingiri",
+      "mobile": "+91 98427 33901",
+      "email": "namakkal@chassiscraft.in",
+      "passwordHash": "$2b$12$.kACrjxdKY7ynCmGfpPnxOfwaQPz7.dNaYpdyUTed/IZ2RPyDP46i",
+      "district": "Namakkal",
+      "accountType": "Workshop",
+      "role": "MANUFACTURER",
+      "subRole": "OWNER",
+      "manufacturerId": "6afc772decc9b8296588fa04",
+      "emailVerified": true,
+      "consentAccepted": true,
+      "refreshTokens": [],
+      "isVerified": true,
+      "isDemo": true,
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.712Z",
+      "updatedAt": "2026-11-17T15:47:57.712Z"
+    },
+    {
+      "_id": "6afc772decc9b8296588f9ff",
+      "fullName": "Karthikeyan Balasubramanian",
+      "mobile": "+91 98940 51129",
+      "email": "kovai@chassiscraft.in",
+      "passwordHash": "$2b$12$.kACrjxdKY7ynCmGfpPnxOfwaQPz7.dNaYpdyUTed/IZ2RPyDP46i",
+      "district": "Coimbatore",
+      "accountType": "Workshop",
+      "role": "MANUFACTURER",
+      "subRole": "OWNER",
+      "manufacturerId": "6afc772decc9b8296588fa05",
+      "emailVerified": true,
+      "consentAccepted": true,
+      "refreshTokens": [],
+      "isVerified": true,
+      "isDemo": true,
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.712Z",
+      "updatedAt": "2026-11-17T15:47:57.712Z"
+    },
+    {
+      "_id": "6afc772decc9b8296588fa00",
+      "fullName": "Muruganandam T.",
+      "mobile": "+91 97890 22341",
+      "email": "erode@chassiscraft.in",
+      "passwordHash": "$2b$12$.kACrjxdKY7ynCmGfpPnxOfwaQPz7.dNaYpdyUTed/IZ2RPyDP46i",
+      "district": "Erode",
+      "accountType": "Workshop",
+      "role": "MANUFACTURER",
+      "subRole": "OWNER",
+      "manufacturerId": "6afc772decc9b8296588fa06",
+      "emailVerified": true,
+      "consentAccepted": true,
+      "refreshTokens": [],
+      "isVerified": true,
+      "isDemo": true,
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.713Z",
+      "updatedAt": "2026-11-17T15:47:57.713Z"
+    },
+    {
+      "_id": "6afc772decc9b8296588fa01",
+      "fullName": "Prakash Narayanan",
+      "mobile": "+91 98409 61200",
+      "email": "chennai@chassiscraft.in",
+      "passwordHash": "$2b$12$.kACrjxdKY7ynCmGfpPnxOfwaQPz7.dNaYpdyUTed/IZ2RPyDP46i",
+      "district": "Chennai",
+      "accountType": "Workshop",
+      "role": "MANUFACTURER",
+      "subRole": "OWNER",
+      "manufacturerId": "6afc772decc9b8296588fa07",
+      "emailVerified": true,
+      "consentAccepted": true,
+      "refreshTokens": [],
+      "isVerified": true,
+      "isDemo": true,
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.713Z",
+      "updatedAt": "2026-11-17T15:47:57.713Z"
+    },
+    {
+      "_id": "6afc772decc9b8296588fa02",
+      "fullName": "Dhanasekaran K.",
+      "mobile": "+91 94433 90123",
+      "email": "salem@chassiscraft.in",
+      "passwordHash": "$2b$12$.kACrjxdKY7ynCmGfpPnxOfwaQPz7.dNaYpdyUTed/IZ2RPyDP46i",
+      "district": "Salem",
+      "accountType": "Workshop",
+      "role": "MANUFACTURER",
+      "subRole": "OWNER",
+      "manufacturerId": "6afc772decc9b8296588fa08",
+      "emailVerified": true,
+      "consentAccepted": true,
+      "refreshTokens": [],
+      "isVerified": true,
+      "isDemo": true,
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.713Z",
+      "updatedAt": "2026-11-17T15:47:57.713Z"
+    },
+    {
+      "_id": "6afc78f756f2491c217f1ceb",
+      "fullName": "vishaal",
+      "mobile": "1234567890",
+      "email": "vishaalnp123@gmail.com",
+      "passwordHash": "$2b$12$8OBocfzpAlBMHBoeKb1UvOYnSunlxdNm4Ci8EuuITarO0mx7SHXA6",
+      "district": "Coimbatore",
+      "accountType": "Individual",
+      "role": "CUSTOMER",
+      "subRole": "INDIVIDUAL",
+      "manufacturerId": null,
+      "avatarUrl": "",
+      "consentAccepted": true,
+      "consentAt": "2026-11-17T15:55:35.748Z",
+      "emailVerified": true,
+      "otpCode": null,
+      "otpExpiresAt": null,
+      "refreshTokens": [
+        "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2YWZjNzhmNzU2ZjI0OTFjMjE3ZjFjZWIiLCJyb2xlIjoiQ1VTVE9NRVIiLCJzdWJSb2xlIjoiSU5ESVZJRFVBTCIsImVtYWlsIjoidmlzaGFhbG5wMTIzQGdtYWlsLmNvbSIsImZ1bGxOYW1lIjoidmlzaGFhbCIsImRpc3RyaWN0IjoiQ29pbWJhdG9yZSIsIm1hbnVmYWN0dXJlcklkIjpudWxsLCJhc3NpZ25lZFByb2plY3RJZHMiOltdLCJpYXQiOjE3OTQ5MzA5NDEsImV4cCI6MTc5NTUzNTc0MX0.0i9dQhZWWxmlpAVqqMRwNOlblX5jq7gGqTCx_s5bmuw"
+      ],
+      "isVerified": true,
+      "isDemo": false,
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:55:35.748Z",
+      "updatedAt": "2026-11-17T15:55:41.500Z"
+    }
+  ],
+  "manufacturers": [
+    {
+      "_id": "6afc772decc9b8296588fa03",
+      "ownerUserId": "6afc772decc9b8296588f9fa",
+      "companyName": "Karur Coach Builders",
+      "slug": "karur-coach-builders",
+      "gstin": "33AAACK4821M1Z4",
+      "district": "Karur",
+      "address": "Plot 14, Kovai Main Road, Vengamedu Industrial Belt, Karur 639006",
+      "coordinates": {
+        "lat": 10.9601,
+        "lng": 78.0766
+      },
+      "specializations": [
+        "Sleeper Coach",
+        "Luxury Coach",
+        "Tourist Bus",
+        "AIS-052 AC Coaches"
+      ],
+      "vehicleSupport": [
+        "Bus"
+      ],
+      "bayCapacity": 14,
+      "activeBays": 12,
+      "workerStrength": 86,
+      "machineryList": [
+        "CNC Press Brake 160T",
+        "MIG/TIG Robotic Seam Welder",
+        "Downdraft Paint Booth (15m)",
+        "Laser Chassis Alignment Jig"
+      ],
+      "avgLeadTimeDays": 42,
+      "rating": 4.9,
+      "reviewCount": 48,
+      "completedBuilds": 312,
+      "onTimeRatePercent": 96,
+      "avgResponseHours": 3,
+      "baseRatePerSqFt": 1950,
+      "warrantyMonths": 36,
+      "verificationStatus": "Verified",
+      "isDemoPartner": true,
+      "isDemo": true,
+      "portfolioImages": [
+        "/src/assets/images/bus_sleeper_coach_1794920939711.jpg",
+        "/src/assets/images/workshop_karur_bay_1794920940437.jpg",
+        "/src/assets/images/hero_coach_workshop_1794920939270.jpg"
+      ],
+      "summary": "AIS-052 certified luxury sleeper and intercity coach specialist in Karur with CNC sheet forming and downdraft PU bake booths.",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.713Z",
+      "updatedAt": "2026-11-25T17:45:49.175Z"
+    },
+    {
+      "_id": "6afc772decc9b8296588fa04",
+      "ownerUserId": "6afc772decc9b8296588f9fe",
+      "companyName": "Namakkal Heavy Body Works",
+      "slug": "namakkal-heavy-body-works",
+      "gstin": "33AABCN9104K1Z9",
+      "district": "Namakkal",
+      "address": "NH-44 Salem Highway, Paramathi Road Logistics Zone, Namakkal 637001",
+      "coordinates": {
+        "lat": 11.2189,
+        "lng": 78.1674
+      },
+      "specializations": [
+        "Closed Container",
+        "Tipper",
+        "Trailer",
+        "Flatbed",
+        "Refrigerated"
+      ],
+      "vehicleSupport": [
+        "Lorry"
+      ],
+      "bayCapacity": 18,
+      "activeBays": 14,
+      "workerStrength": 104,
+      "machineryList": [
+        "Hydraulic Shear 4000mm",
+        "Plasma Profile Cutter",
+        "Submerged Arc Welder",
+        "Shot Blasting Chamber"
+      ],
+      "avgLeadTimeDays": 24,
+      "rating": 4.8,
+      "reviewCount": 64,
+      "completedBuilds": 580,
+      "onTimeRatePercent": 95,
+      "avgResponseHours": 2,
+      "baseRatePerSqFt": 1450,
+      "warrantyMonths": 24,
+      "verificationStatus": "Verified",
+      "isDemoPartner": true,
+      "isDemo": true,
+      "portfolioImages": [
+        "/src/assets/images/lorry_container_truck_1794920941248.jpg",
+        "/src/assets/images/workshop_karur_bay_1794920940437.jpg"
+      ],
+      "summary": "High-payload corrugated steel container, tipper, and multi-axle trailer fabricator serving Namakkal & Salem fleet corridors.",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.713Z",
+      "updatedAt": "2026-11-17T15:47:57.713Z"
+    },
+    {
+      "_id": "6afc772decc9b8296588fa05",
+      "ownerUserId": "6afc772decc9b8296588f9ff",
+      "companyName": "Kovai Fleet Fabricators",
+      "slug": "kovai-fleet-fabricators",
+      "gstin": "33AADCK2319P1Z2",
+      "district": "Coimbatore",
+      "address": "SF 412, Avinashi Road Industrial Estate, Neelambur, Coimbatore 641062",
+      "coordinates": {
+        "lat": 11.0698,
+        "lng": 77.0928
+      },
+      "specializations": [
+        "School Bus",
+        "Staff Bus",
+        "Mini Bus",
+        "Closed Container",
+        "Cargo"
+      ],
+      "vehicleSupport": [
+        "Bus",
+        "Lorry"
+      ],
+      "bayCapacity": 12,
+      "activeBays": 8,
+      "workerStrength": 68,
+      "machineryList": [
+        "Fiber Glass FRP Molding Unit",
+        "200T Hydraulic Press",
+        "Epoxy Anti-Corrosion Line",
+        "Electrical Harness Test Bench"
+      ],
+      "avgLeadTimeDays": 30,
+      "rating": 4.7,
+      "reviewCount": 37,
+      "completedBuilds": 245,
+      "onTimeRatePercent": 92,
+      "avgResponseHours": 4,
+      "baseRatePerSqFt": 1720,
+      "warrantyMonths": 24,
+      "verificationStatus": "Verified",
+      "isDemoPartner": true,
+      "isDemo": true,
+      "portfolioImages": [
+        "/src/assets/images/workshop_karur_bay_1794920940437.jpg",
+        "/src/assets/images/bus_sleeper_coach_1794920939711.jpg",
+        "/src/assets/images/lorry_container_truck_1794920941248.jpg"
+      ],
+      "summary": "Dual Bus & Commercial Cargo body builder known for AIS-063 school bus safety compliance and institutional fleet turnarounds.",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.713Z",
+      "updatedAt": "2026-11-17T15:47:57.713Z"
+    },
+    {
+      "_id": "6afc772decc9b8296588fa06",
+      "ownerUserId": "6afc772decc9b8296588fa00",
+      "companyName": "Cauvery Coach & Cargo Engineering",
+      "slug": "cauvery-coach-cargo",
+      "gstin": "33AAFCC7720L1Z8",
+      "district": "Erode",
+      "address": "Perundurai SIPCOT Phase II, Plot B-22, Erode 638052",
+      "coordinates": {
+        "lat": 11.2756,
+        "lng": 77.5872
+      },
+      "specializations": [
+        "Seater Coach",
+        "Staff Bus",
+        "Open Body",
+        "Refrigerated"
+      ],
+      "vehicleSupport": [
+        "Bus",
+        "Lorry"
+      ],
+      "bayCapacity": 10,
+      "activeBays": 6,
+      "workerStrength": 52,
+      "machineryList": [
+        "PUF Insulation Injection Rig",
+        "CNC Sheet Bending",
+        "MIG Welding Bays"
+      ],
+      "avgLeadTimeDays": 28,
+      "rating": 4.6,
+      "reviewCount": 22,
+      "completedBuilds": 164,
+      "onTimeRatePercent": 91,
+      "avgResponseHours": 5,
+      "baseRatePerSqFt": 1620,
+      "warrantyMonths": 18,
+      "verificationStatus": "Verified",
+      "isDemoPartner": true,
+      "isDemo": true,
+      "portfolioImages": [
+        "/src/assets/images/lorry_container_truck_1794920941248.jpg",
+        "/src/assets/images/bus_sleeper_coach_1794920939711.jpg"
+      ],
+      "summary": "SIPCOT Perundurai facility specializing in textile cargo containers, cold-chain reefers, and industrial staff coaches.",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.714Z",
+      "updatedAt": "2026-11-17T15:47:57.714Z"
+    },
+    {
+      "_id": "6afc772decc9b8296588fa07",
+      "ownerUserId": "6afc772decc9b8296588fa01",
+      "companyName": "Coromandel Commercial Motors & Bodies",
+      "slug": "coromandel-commercial-bodies",
+      "gstin": "33AABCC8812R1Z1",
+      "district": "Chennai",
+      "address": "Oragadam Industrial Corridor, Plot 89, Sriperumbudur, Chennai 602105",
+      "coordinates": {
+        "lat": 12.8384,
+        "lng": 79.9511
+      },
+      "specializations": [
+        "Luxury Coach",
+        "Special-Purpose",
+        "Closed Container",
+        "Flatbed"
+      ],
+      "vehicleSupport": [
+        "Bus",
+        "Lorry"
+      ],
+      "bayCapacity": 16,
+      "activeBays": 10,
+      "workerStrength": 95,
+      "machineryList": [
+        "5-Axis FRP Mould Router",
+        "Laser Tube Cutter",
+        "Automated Paint Oven"
+      ],
+      "avgLeadTimeDays": 36,
+      "rating": 4.8,
+      "reviewCount": 31,
+      "completedBuilds": 210,
+      "onTimeRatePercent": 93,
+      "avgResponseHours": 4,
+      "baseRatePerSqFt": 2050,
+      "warrantyMonths": 36,
+      "verificationStatus": "Verified",
+      "isDemoPartner": true,
+      "isDemo": true,
+      "portfolioImages": [
+        "/src/assets/images/hero_coach_workshop_1794920939270.jpg",
+        "/src/assets/images/lorry_container_truck_1794920941248.jpg"
+      ],
+      "summary": "Port-proximate Oragadam workshop delivering export-grade port trailers, EV bus bodies, and executive corporate coaches.",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.714Z",
+      "updatedAt": "2026-11-17T15:47:57.714Z"
+    },
+    {
+      "_id": "6afc772decc9b8296588fa08",
+      "ownerUserId": "6afc772decc9b8296588fa02",
+      "companyName": "Salem Steel & Tipper Craft",
+      "slug": "salem-steel-tipper-craft",
+      "gstin": "33AAECS5540M1Z6",
+      "district": "Salem",
+      "address": "Sankagiri Main Road, Steel Plant Bypass, Salem 636302",
+      "coordinates": {
+        "lat": 11.6521,
+        "lng": 78.0816
+      },
+      "specializations": [
+        "Tipper",
+        "Open Body",
+        "Trailer"
+      ],
+      "vehicleSupport": [
+        "Lorry"
+      ],
+      "bayCapacity": 8,
+      "activeBays": 3,
+      "workerStrength": 34,
+      "machineryList": [
+        "Hardox Wear-Plate Bender",
+        "Hydraulic Tipping Cylinder Test Rig"
+      ],
+      "avgLeadTimeDays": 21,
+      "rating": 4.4,
+      "reviewCount": 9,
+      "completedBuilds": 74,
+      "onTimeRatePercent": 89,
+      "avgResponseHours": 6,
+      "baseRatePerSqFt": 1380,
+      "warrantyMonths": 18,
+      "verificationStatus": "Pending Verification",
+      "isDemoPartner": true,
+      "isDemo": true,
+      "portfolioImages": [
+        "/src/assets/images/workshop_karur_bay_1794920940437.jpg"
+      ],
+      "summary": "Heavy mining tipper and quarry dumper body specialist utilizing Hardox-grade wear plates near Salem Steel corridor.",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.714Z",
+      "updatedAt": "2026-11-17T15:47:57.714Z"
+    }
+  ],
+  "chassisListings": [
+    {
+      "_id": "6afc772decc9b8296588fa0c",
+      "oemBrand": "Ashok Leyland",
+      "modelName": "12M FE Viking Sleeper Cowl",
+      "vehicleType": "Bus",
+      "gvwKg": 16200,
+      "wheelbaseMm": 6200,
+      "engineSpec": "H-Series 6-Cyl CRS 184 HP / 700 Nm",
+      "fuelType": "Diesel",
+      "emissionNorm": "BS-VI Phase 2",
+      "exShowroomPriceINR": 2075000,
+      "priceHistory": [
+        {
+          "date": "2026-08",
+          "priceINR": 2560000
+        },
+        {
+          "date": "2026-09",
+          "priceINR": 2540000
+        },
+        {
+          "date": "2026-10",
+          "priceINR": 2510000
+        },
+        {
+          "date": "2026-11",
+          "priceINR": 2480000
+        },
+        {
+          "date": "2026-11-17",
+          "priceINR": 2435000
+        },
+        {
+          "date": "2026-11-17",
+          "priceINR": 2390000
+        },
+        {
+          "date": "2026-11-17",
+          "priceINR": 2345000
+        },
+        {
+          "date": "2026-11-17",
+          "priceINR": 2300000
+        },
+        {
+          "date": "2026-11-17",
+          "priceINR": 2255000
+        },
+        {
+          "date": "2026-11-17",
+          "priceINR": 2210000
+        },
+        {
+          "date": "2026-11-17",
+          "priceINR": 2165000
+        },
+        {
+          "date": "2026-11-17",
+          "priceINR": 2120000
+        },
+        {
+          "date": "2026-11-17",
+          "priceINR": 2075000
+        }
+      ],
+      "dealerName": "TVS Mobility Commercial — Coimbatore",
+      "dealerDistrict": "Coimbatore",
+      "compatibleBodies": [
+        "Sleeper Coach",
+        "Seater Coach",
+        "Luxury Coach",
+        "Tourist"
+      ],
+      "imageUrl": "/src/assets/images/chassis_bare_frame_1794920941916.jpg",
+      "inStock": true,
+      "isDemo": true,
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.714Z",
+      "updatedAt": "2026-11-17T15:59:30.800Z"
+    },
+    {
+      "_id": "6afc772decc9b8296588fa0d",
+      "oemBrand": "BharatBenz",
+      "modelName": "1624 Glider Rear-Engine Coach Chassis",
+      "vehicleType": "Bus",
+      "gvwKg": 16500,
+      "wheelbaseMm": 6500,
+      "engineSpec": "OM926 7.2L 241 HP / 850 Nm",
+      "fuelType": "Diesel",
+      "emissionNorm": "BS-VI Phase 2",
+      "exShowroomPriceINR": 3250000,
+      "priceHistory": [
+        {
+          "date": "2026-08",
+          "priceINR": 3290000
+        },
+        {
+          "date": "2026-09",
+          "priceINR": 3290000
+        },
+        {
+          "date": "2026-10",
+          "priceINR": 3260000
+        },
+        {
+          "date": "2026-11",
+          "priceINR": 3250000
+        }
+      ],
+      "dealerName": "Daimler TN Commercial — Oragadam",
+      "dealerDistrict": "Chennai",
+      "compatibleBodies": [
+        "Luxury Coach",
+        "Sleeper Coach",
+        "Tourist"
+      ],
+      "imageUrl": "/src/assets/images/chassis_bare_frame_1794920941916.jpg",
+      "inStock": true,
+      "isDemo": true,
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.714Z",
+      "updatedAt": "2026-11-17T15:47:57.714Z"
+    },
+    {
+      "_id": "6afc772decc9b8296588fa0e",
+      "oemBrand": "Tata",
+      "modelName": "LPO 1618/62 School & Staff Bus Cowl",
+      "vehicleType": "Bus",
+      "gvwKg": 16200,
+      "wheelbaseMm": 6200,
+      "engineSpec": "Cummins ISBe 5.9L 180 HP",
+      "fuelType": "Diesel",
+      "emissionNorm": "BS-VI Phase 2",
+      "exShowroomPriceINR": 1975000,
+      "priceHistory": [
+        {
+          "date": "2026-08",
+          "priceINR": 2340000
+        },
+        {
+          "date": "2026-09",
+          "priceINR": 2320000
+        },
+        {
+          "date": "2026-10",
+          "priceINR": 2310000
+        },
+        {
+          "date": "2026-11",
+          "priceINR": 2290000
+        },
+        {
+          "date": "2026-11-17",
+          "priceINR": 2245000
+        },
+        {
+          "date": "2026-11-17",
+          "priceINR": 2200000
+        },
+        {
+          "date": "2026-11-17",
+          "priceINR": 2155000
+        },
+        {
+          "date": "2026-11-17",
+          "priceINR": 2110000
+        },
+        {
+          "date": "2026-11-17",
+          "priceINR": 2065000
+        },
+        {
+          "date": "2026-11-17",
+          "priceINR": 2020000
+        },
+        {
+          "date": "2026-11-17",
+          "priceINR": 1975000
+        }
+      ],
+      "dealerName": "VST Motors Tata Commercial — Madurai",
+      "dealerDistrict": "Madurai",
+      "compatibleBodies": [
+        "School",
+        "Staff",
+        "Seater Coach"
+      ],
+      "imageUrl": "/src/assets/images/chassis_bare_frame_1794920941916.jpg",
+      "inStock": true,
+      "isDemo": true,
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.715Z",
+      "updatedAt": "2026-11-17T15:59:36.353Z"
+    },
+    {
+      "_id": "6afc772decc9b8296588fa0f",
+      "oemBrand": "Eicher",
+      "modelName": "Pro 3011 LWB Mini & Staff Cowl",
+      "vehicleType": "Bus",
+      "gvwKg": 11200,
+      "wheelbaseMm": 4760,
+      "engineSpec": "E494 4-Cyl 160 HP VEDX5",
+      "fuelType": "CNG",
+      "emissionNorm": "BS-VI Phase 2",
+      "exShowroomPriceINR": 1470000,
+      "priceHistory": [
+        {
+          "date": "2026-08",
+          "priceINR": 1780000
+        },
+        {
+          "date": "2026-09",
+          "priceINR": 1765000
+        },
+        {
+          "date": "2026-10",
+          "priceINR": 1750000
+        },
+        {
+          "date": "2026-11",
+          "priceINR": 1740000
+        },
+        {
+          "date": "2026-11-17",
+          "priceINR": 1695000
+        },
+        {
+          "date": "2026-11-17",
+          "priceINR": 1650000
+        },
+        {
+          "date": "2026-11-17",
+          "priceINR": 1605000
+        },
+        {
+          "date": "2026-11-17",
+          "priceINR": 1560000
+        },
+        {
+          "date": "2026-11-17",
+          "priceINR": 1515000
+        },
+        {
+          "date": "2026-11-21",
+          "priceINR": 1470000
+        }
+      ],
+      "dealerName": "Kongu Eicher Motors — Erode",
+      "dealerDistrict": "Erode",
+      "compatibleBodies": [
+        "Mini Bus",
+        "School",
+        "Staff",
+        "Special-Purpose"
+      ],
+      "imageUrl": "/src/assets/images/chassis_bare_frame_1794920941916.jpg",
+      "inStock": true,
+      "isDemo": true,
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.715Z",
+      "updatedAt": "2026-11-21T07:26:33.318Z"
+    },
+    {
+      "_id": "6afc772decc9b8296588fa10",
+      "oemBrand": "Ashok Leyland",
+      "modelName": "AVTR 2820 6x2 Haulage Chassis Cab",
+      "vehicleType": "Lorry",
+      "gvwKg": 28000,
+      "wheelbaseMm": 5400,
+      "engineSpec": "A-Series 6-Cyl 200 HP / 700 Nm",
+      "fuelType": "Diesel",
+      "emissionNorm": "BS-VI Phase 2",
+      "exShowroomPriceINR": 2955000,
+      "priceHistory": [
+        {
+          "date": "2026-08",
+          "priceINR": 3250000
+        },
+        {
+          "date": "2026-09",
+          "priceINR": 3220000
+        },
+        {
+          "date": "2026-10",
+          "priceINR": 3200000
+        },
+        {
+          "date": "2026-11",
+          "priceINR": 3180000
+        },
+        {
+          "date": "2026-11-17",
+          "priceINR": 3135000
+        },
+        {
+          "date": "2026-11-17",
+          "priceINR": 3090000
+        },
+        {
+          "date": "2026-11-17",
+          "priceINR": 3045000
+        },
+        {
+          "date": "2026-11-17",
+          "priceINR": 3000000
+        },
+        {
+          "date": "2026-11-17",
+          "priceINR": 2955000
+        }
+      ],
+      "dealerName": "Rajalakshmi Commercials — Namakkal",
+      "dealerDistrict": "Namakkal",
+      "compatibleBodies": [
+        "Closed Container",
+        "Open Body",
+        "Cargo",
+        "Refrigerated"
+      ],
+      "imageUrl": "/src/assets/images/chassis_bare_frame_1794920941916.jpg",
+      "inStock": true,
+      "isDemo": true,
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.715Z",
+      "updatedAt": "2026-11-17T15:59:28.929Z"
+    },
+    {
+      "_id": "6afc772decc9b8296588fa11",
+      "oemBrand": "Tata",
+      "modelName": "Prima 3530.K Tipper Chassis Cab",
+      "vehicleType": "Lorry",
+      "gvwKg": 35000,
+      "wheelbaseMm": 5250,
+      "engineSpec": "Cummins ISBe 6.7L 300 HP / 1100 Nm",
+      "fuelType": "Diesel",
+      "emissionNorm": "BS-VI Phase 2",
+      "exShowroomPriceINR": 4450000,
+      "priceHistory": [
+        {
+          "date": "2026-08",
+          "priceINR": 4520000
+        },
+        {
+          "date": "2026-09",
+          "priceINR": 4490000
+        },
+        {
+          "date": "2026-10",
+          "priceINR": 4470000
+        },
+        {
+          "date": "2026-11",
+          "priceINR": 4450000
+        }
+      ],
+      "dealerName": "Salem Tata Heavy Trucks",
+      "dealerDistrict": "Salem",
+      "compatibleBodies": [
+        "Tipper",
+        "Flatbed"
+      ],
+      "imageUrl": "/src/assets/images/chassis_bare_frame_1794920941916.jpg",
+      "inStock": true,
+      "isDemo": true,
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.715Z",
+      "updatedAt": "2026-11-17T15:47:57.715Z"
+    },
+    {
+      "_id": "6afc772decc9b8296588fa12",
+      "oemBrand": "BharatBenz",
+      "modelName": "4828R 10x2 Multi-Axle Rigid Chassis",
+      "vehicleType": "Lorry",
+      "gvwKg": 47500,
+      "wheelbaseMm": 6775,
+      "engineSpec": "OM926 281 HP / 1100 Nm",
+      "fuelType": "Diesel",
+      "emissionNorm": "BS-VI Phase 2",
+      "exShowroomPriceINR": 4920000,
+      "priceHistory": [
+        {
+          "date": "2026-08",
+          "priceINR": 4990000
+        },
+        {
+          "date": "2026-09",
+          "priceINR": 4960000
+        },
+        {
+          "date": "2026-10",
+          "priceINR": 4950000
+        },
+        {
+          "date": "2026-11",
+          "priceINR": 4920000
+        }
+      ],
+      "dealerName": "Daimler TN Commercial — Karur",
+      "dealerDistrict": "Karur",
+      "compatibleBodies": [
+        "Closed Container",
+        "Cargo",
+        "Trailer",
+        "Flatbed"
+      ],
+      "imageUrl": "/src/assets/images/chassis_bare_frame_1794920941916.jpg",
+      "inStock": true,
+      "isDemo": true,
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.716Z",
+      "updatedAt": "2026-11-17T15:47:57.716Z"
+    },
+    {
+      "_id": "6afc772decc9b8296588fa13",
+      "oemBrand": "Mahindra",
+      "modelName": "Blazo X 28 BS-VI Cab Chassis",
+      "vehicleType": "Lorry",
+      "gvwKg": 28000,
+      "wheelbaseMm": 5350,
+      "engineSpec": "mPower FuelSmart 7.2L 276 HP",
+      "fuelType": "Diesel",
+      "emissionNorm": "BS-VI Phase 2",
+      "exShowroomPriceINR": 3040000,
+      "priceHistory": [
+        {
+          "date": "2026-08",
+          "priceINR": 3120000
+        },
+        {
+          "date": "2026-09",
+          "priceINR": 3090000
+        },
+        {
+          "date": "2026-10",
+          "priceINR": 3060000
+        },
+        {
+          "date": "2026-11",
+          "priceINR": 3040000
+        }
+      ],
+      "dealerName": "CAI Mahindra Commercials — Trichy",
+      "dealerDistrict": "Trichy",
+      "compatibleBodies": [
+        "Open Body",
+        "Closed Container",
+        "Refrigerated",
+        "Custom"
+      ],
+      "imageUrl": "/src/assets/images/chassis_bare_frame_1794920941916.jpg",
+      "inStock": true,
+      "isDemo": true,
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.716Z",
+      "updatedAt": "2026-11-17T15:47:57.716Z"
+    }
+  ],
+  "vehicleProjects": [
+    {
+      "_id": "6afc772decc9b8296588fa09",
+      "projectCode": "CC-TN-2026-104",
+      "customerId": "6afc772decc9b8296588f9f8",
+      "manufacturerId": "6afc772decc9b8296588fa03",
+      "chassisListingId": "6afc772decc9b8296588fa0c",
+      "byocDetails": {
+        "isByoc": false,
+        "vinOrChassisNo": "MB1PBECD0PNA19482",
+        "rcDocumentUrl": "",
+        "oemBrand": "Ashok Leyland",
+        "modelYear": 2026
+      },
+      "vehicleType": "Bus",
+      "bodyCategory": "Sleeper Coach",
+      "title": "36-Berth 2x1 AC Luxury Sleeper Coach (Coimbatore-Chennai Route)",
+      "status": "In Production",
+      "currentStage": 8,
+      "pendingApprovalStage": 8,
+      "nextMilestoneDueLabel": "Stage 8 Panelling Rivet QA Release",
+      "nextMilestoneDueAmountINR": 218000,
+      "version": 1,
+      "isLocked": true,
+      "stages": [
+        {
+          "stageNumber": 1,
+          "stageName": "Order Confirmed",
+          "status": "Completed",
+          "plannedDate": "2026-10-27T15:47:57.717Z",
+          "actualDate": "2026-10-27T15:47:57.717Z",
+          "delayReason": "",
+          "proofPhotos": [
+            "/src/assets/images/workshop_karur_bay_1794920940437.jpg"
+          ],
+          "qaChecklist": [
+            {
+              "label": "Order Confirmed Structural & Spec Audit",
+              "passed": true
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": true
+            }
+          ],
+          "assignedLead": "M. Elangovan (Master Welder)"
+        },
+        {
+          "stageNumber": 2,
+          "stageName": "Chassis Inspection",
+          "status": "Completed",
+          "plannedDate": "2026-10-30T15:47:57.717Z",
+          "actualDate": "2026-10-30T15:47:57.717Z",
+          "delayReason": "",
+          "proofPhotos": [
+            "/src/assets/images/workshop_karur_bay_1794920940437.jpg"
+          ],
+          "qaChecklist": [
+            {
+              "label": "Chassis Inspection Structural & Spec Audit",
+              "passed": true
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": true
+            }
+          ],
+          "assignedLead": "M. Elangovan (Master Welder)"
+        },
+        {
+          "stageNumber": 3,
+          "stageName": "Blueprint Approval",
+          "status": "Completed",
+          "plannedDate": "2026-11-02T15:47:57.717Z",
+          "actualDate": "2026-11-02T15:47:57.717Z",
+          "delayReason": "",
+          "proofPhotos": [
+            "/src/assets/images/workshop_karur_bay_1794920940437.jpg"
+          ],
+          "qaChecklist": [
+            {
+              "label": "Blueprint Approval Structural & Spec Audit",
+              "passed": true
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": true
+            }
+          ],
+          "assignedLead": "M. Elangovan (Master Welder)"
+        },
+        {
+          "stageNumber": 4,
+          "stageName": "Material Procurement",
+          "status": "Completed",
+          "plannedDate": "2026-11-05T15:47:57.717Z",
+          "actualDate": "2026-11-05T15:47:57.717Z",
+          "delayReason": "",
+          "proofPhotos": [
+            "/src/assets/images/workshop_karur_bay_1794920940437.jpg"
+          ],
+          "qaChecklist": [
+            {
+              "label": "Material Procurement Structural & Spec Audit",
+              "passed": true
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": true
+            }
+          ],
+          "assignedLead": "M. Elangovan (Master Welder)"
+        },
+        {
+          "stageNumber": 5,
+          "stageName": "Chassis Prep",
+          "status": "Completed",
+          "plannedDate": "2026-11-08T15:47:57.717Z",
+          "actualDate": "2026-11-08T15:47:57.717Z",
+          "delayReason": "",
+          "proofPhotos": [
+            "/src/assets/images/workshop_karur_bay_1794920940437.jpg"
+          ],
+          "qaChecklist": [
+            {
+              "label": "Chassis Prep Structural & Spec Audit",
+              "passed": true
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": true
+            }
+          ],
+          "assignedLead": "M. Elangovan (Master Welder)"
+        },
+        {
+          "stageNumber": 6,
+          "stageName": "Structural Frame",
+          "status": "Completed",
+          "plannedDate": "2026-11-11T15:47:57.717Z",
+          "actualDate": "2026-11-11T15:47:57.717Z",
+          "delayReason": "",
+          "proofPhotos": [
+            "/src/assets/images/workshop_karur_bay_1794920940437.jpg"
+          ],
+          "qaChecklist": [
+            {
+              "label": "Structural Frame Structural & Spec Audit",
+              "passed": true
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": true
+            }
+          ],
+          "assignedLead": "M. Elangovan (Master Welder)"
+        },
+        {
+          "stageNumber": 7,
+          "stageName": "Body Shell",
+          "status": "Completed",
+          "plannedDate": "2026-11-14T15:47:57.717Z",
+          "actualDate": "2026-11-14T15:47:57.717Z",
+          "delayReason": "",
+          "proofPhotos": [
+            "/src/assets/images/workshop_karur_bay_1794920940437.jpg"
+          ],
+          "qaChecklist": [
+            {
+              "label": "Body Shell Structural & Spec Audit",
+              "passed": true
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": true
+            }
+          ],
+          "assignedLead": "M. Elangovan (Master Welder)"
+        },
+        {
+          "stageNumber": 8,
+          "stageName": "Panelling",
+          "status": "Awaiting Customer Approval",
+          "plannedDate": "2026-11-17T15:47:57.717Z",
+          "actualDate": null,
+          "delayReason": "",
+          "proofPhotos": [
+            "/src/assets/images/workshop_karur_bay_1794920940437.jpg"
+          ],
+          "qaChecklist": [
+            {
+              "label": "Panelling Structural & Spec Audit",
+              "passed": false
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": false
+            }
+          ],
+          "assignedLead": "R. Saravanan (QA Lead)"
+        },
+        {
+          "stageNumber": 9,
+          "stageName": "Interior / Exterior",
+          "status": "Pending",
+          "plannedDate": "2026-11-20T15:47:57.717Z",
+          "actualDate": null,
+          "delayReason": "",
+          "proofPhotos": [],
+          "qaChecklist": [
+            {
+              "label": "Interior / Exterior Structural & Spec Audit",
+              "passed": false
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": false
+            }
+          ],
+          "assignedLead": "R. Saravanan (QA Lead)"
+        },
+        {
+          "stageNumber": 10,
+          "stageName": "Electrical / Mechanical",
+          "status": "Pending",
+          "plannedDate": "2026-11-23T15:47:57.717Z",
+          "actualDate": null,
+          "delayReason": "",
+          "proofPhotos": [],
+          "qaChecklist": [
+            {
+              "label": "Electrical / Mechanical Structural & Spec Audit",
+              "passed": false
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": false
+            }
+          ],
+          "assignedLead": "R. Saravanan (QA Lead)"
+        },
+        {
+          "stageNumber": 11,
+          "stageName": "Paint & Livery",
+          "status": "Pending",
+          "plannedDate": "2026-11-26T15:47:57.717Z",
+          "actualDate": null,
+          "delayReason": "",
+          "proofPhotos": [],
+          "qaChecklist": [
+            {
+              "label": "Paint & Livery Structural & Spec Audit",
+              "passed": false
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": false
+            }
+          ],
+          "assignedLead": "R. Saravanan (QA Lead)"
+        },
+        {
+          "stageNumber": 12,
+          "stageName": "Internal QA",
+          "status": "Pending",
+          "plannedDate": "2026-11-29T15:47:57.717Z",
+          "actualDate": null,
+          "delayReason": "",
+          "proofPhotos": [],
+          "qaChecklist": [
+            {
+              "label": "Internal QA Structural & Spec Audit",
+              "passed": false
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": false
+            }
+          ],
+          "assignedLead": "R. Saravanan (QA Lead)"
+        },
+        {
+          "stageNumber": 13,
+          "stageName": "Customer PDI",
+          "status": "Pending",
+          "plannedDate": "2026-12-02T15:47:57.717Z",
+          "actualDate": null,
+          "delayReason": "",
+          "proofPhotos": [],
+          "qaChecklist": [
+            {
+              "label": "Customer PDI Structural & Spec Audit",
+              "passed": false
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": false
+            }
+          ],
+          "assignedLead": "R. Saravanan (QA Lead)"
+        },
+        {
+          "stageNumber": 14,
+          "stageName": "Delivery",
+          "status": "Pending",
+          "plannedDate": "2026-12-05T15:47:57.717Z",
+          "actualDate": null,
+          "delayReason": "",
+          "proofPhotos": [],
+          "qaChecklist": [
+            {
+              "label": "Delivery Structural & Spec Audit",
+              "passed": false
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": false
+            }
+          ],
+          "assignedLead": "R. Saravanan (QA Lead)"
+        }
+      ],
+      "totalQuotedINR": 2180000,
+      "totalPaidINR": 1308000,
+      "estimatedDeliveryDate": "2026-12-05T15:47:57.717Z",
+      "isDemo": true,
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.717Z",
+      "updatedAt": "2026-11-17T15:47:57.717Z"
+    },
+    {
+      "_id": "6afc772decc9b8296588fa0a",
+      "projectCode": "CC-TN-2026-109",
+      "customerId": "6afc772decc9b8296588f9f8",
+      "manufacturerId": "6afc772decc9b8296588fa04",
+      "chassisListingId": "6afc772decc9b8296588fa10",
+      "byocDetails": {
+        "isByoc": true,
+        "vinOrChassisNo": "MB1AVTR28PNB88210",
+        "rcDocumentUrl": "rc-tn38-demo.pdf",
+        "oemBrand": "Ashok Leyland",
+        "modelYear": 2025
+      },
+      "vehicleType": "Lorry",
+      "bodyCategory": "Closed Container",
+      "title": "32-Ft High-Cube Corrugated Steel Textile Container",
+      "status": "Quoting",
+      "currentStage": 1,
+      "pendingApprovalStage": null,
+      "nextMilestoneDueLabel": "Quote Acceptance Advance (25%)",
+      "nextMilestoneDueAmountINR": 171250,
+      "version": 1,
+      "isLocked": false,
+      "stages": [
+        {
+          "stageNumber": 1,
+          "stageName": "Order Confirmed",
+          "status": "In Progress",
+          "plannedDate": "2026-11-17T15:47:57.718Z",
+          "actualDate": null,
+          "delayReason": "",
+          "proofPhotos": [],
+          "qaChecklist": [
+            {
+              "label": "Order Confirmed Structural & Spec Audit",
+              "passed": false
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": false
+            }
+          ],
+          "assignedLead": "M. Elangovan (Master Welder)"
+        },
+        {
+          "stageNumber": 2,
+          "stageName": "Chassis Inspection",
+          "status": "Pending",
+          "plannedDate": "2026-11-20T15:47:57.718Z",
+          "actualDate": null,
+          "delayReason": "",
+          "proofPhotos": [],
+          "qaChecklist": [
+            {
+              "label": "Chassis Inspection Structural & Spec Audit",
+              "passed": false
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": false
+            }
+          ],
+          "assignedLead": "M. Elangovan (Master Welder)"
+        },
+        {
+          "stageNumber": 3,
+          "stageName": "Blueprint Approval",
+          "status": "Pending",
+          "plannedDate": "2026-11-23T15:47:57.718Z",
+          "actualDate": null,
+          "delayReason": "",
+          "proofPhotos": [],
+          "qaChecklist": [
+            {
+              "label": "Blueprint Approval Structural & Spec Audit",
+              "passed": false
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": false
+            }
+          ],
+          "assignedLead": "M. Elangovan (Master Welder)"
+        },
+        {
+          "stageNumber": 4,
+          "stageName": "Material Procurement",
+          "status": "Pending",
+          "plannedDate": "2026-11-26T15:47:57.718Z",
+          "actualDate": null,
+          "delayReason": "",
+          "proofPhotos": [],
+          "qaChecklist": [
+            {
+              "label": "Material Procurement Structural & Spec Audit",
+              "passed": false
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": false
+            }
+          ],
+          "assignedLead": "M. Elangovan (Master Welder)"
+        },
+        {
+          "stageNumber": 5,
+          "stageName": "Chassis Prep",
+          "status": "Pending",
+          "plannedDate": "2026-11-29T15:47:57.718Z",
+          "actualDate": null,
+          "delayReason": "",
+          "proofPhotos": [],
+          "qaChecklist": [
+            {
+              "label": "Chassis Prep Structural & Spec Audit",
+              "passed": false
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": false
+            }
+          ],
+          "assignedLead": "M. Elangovan (Master Welder)"
+        },
+        {
+          "stageNumber": 6,
+          "stageName": "Structural Frame",
+          "status": "Pending",
+          "plannedDate": "2026-12-02T15:47:57.718Z",
+          "actualDate": null,
+          "delayReason": "",
+          "proofPhotos": [],
+          "qaChecklist": [
+            {
+              "label": "Structural Frame Structural & Spec Audit",
+              "passed": false
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": false
+            }
+          ],
+          "assignedLead": "M. Elangovan (Master Welder)"
+        },
+        {
+          "stageNumber": 7,
+          "stageName": "Body Shell",
+          "status": "Pending",
+          "plannedDate": "2026-12-05T15:47:57.718Z",
+          "actualDate": null,
+          "delayReason": "",
+          "proofPhotos": [],
+          "qaChecklist": [
+            {
+              "label": "Body Shell Structural & Spec Audit",
+              "passed": false
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": false
+            }
+          ],
+          "assignedLead": "M. Elangovan (Master Welder)"
+        },
+        {
+          "stageNumber": 8,
+          "stageName": "Panelling",
+          "status": "Pending",
+          "plannedDate": "2026-12-08T15:47:57.718Z",
+          "actualDate": null,
+          "delayReason": "",
+          "proofPhotos": [],
+          "qaChecklist": [
+            {
+              "label": "Panelling Structural & Spec Audit",
+              "passed": false
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": false
+            }
+          ],
+          "assignedLead": "R. Saravanan (QA Lead)"
+        },
+        {
+          "stageNumber": 9,
+          "stageName": "Interior / Exterior",
+          "status": "Pending",
+          "plannedDate": "2026-12-11T15:47:57.718Z",
+          "actualDate": null,
+          "delayReason": "",
+          "proofPhotos": [],
+          "qaChecklist": [
+            {
+              "label": "Interior / Exterior Structural & Spec Audit",
+              "passed": false
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": false
+            }
+          ],
+          "assignedLead": "R. Saravanan (QA Lead)"
+        },
+        {
+          "stageNumber": 10,
+          "stageName": "Electrical / Mechanical",
+          "status": "Pending",
+          "plannedDate": "2026-12-14T15:47:57.718Z",
+          "actualDate": null,
+          "delayReason": "",
+          "proofPhotos": [],
+          "qaChecklist": [
+            {
+              "label": "Electrical / Mechanical Structural & Spec Audit",
+              "passed": false
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": false
+            }
+          ],
+          "assignedLead": "R. Saravanan (QA Lead)"
+        },
+        {
+          "stageNumber": 11,
+          "stageName": "Paint & Livery",
+          "status": "Pending",
+          "plannedDate": "2026-12-17T15:47:57.718Z",
+          "actualDate": null,
+          "delayReason": "",
+          "proofPhotos": [],
+          "qaChecklist": [
+            {
+              "label": "Paint & Livery Structural & Spec Audit",
+              "passed": false
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": false
+            }
+          ],
+          "assignedLead": "R. Saravanan (QA Lead)"
+        },
+        {
+          "stageNumber": 12,
+          "stageName": "Internal QA",
+          "status": "Pending",
+          "plannedDate": "2026-12-20T15:47:57.718Z",
+          "actualDate": null,
+          "delayReason": "",
+          "proofPhotos": [],
+          "qaChecklist": [
+            {
+              "label": "Internal QA Structural & Spec Audit",
+              "passed": false
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": false
+            }
+          ],
+          "assignedLead": "R. Saravanan (QA Lead)"
+        },
+        {
+          "stageNumber": 13,
+          "stageName": "Customer PDI",
+          "status": "Pending",
+          "plannedDate": "2026-12-23T15:47:57.718Z",
+          "actualDate": null,
+          "delayReason": "",
+          "proofPhotos": [],
+          "qaChecklist": [
+            {
+              "label": "Customer PDI Structural & Spec Audit",
+              "passed": false
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": false
+            }
+          ],
+          "assignedLead": "R. Saravanan (QA Lead)"
+        },
+        {
+          "stageNumber": 14,
+          "stageName": "Delivery",
+          "status": "Pending",
+          "plannedDate": "2026-12-26T15:47:57.718Z",
+          "actualDate": null,
+          "delayReason": "",
+          "proofPhotos": [],
+          "qaChecklist": [
+            {
+              "label": "Delivery Structural & Spec Audit",
+              "passed": false
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": false
+            }
+          ],
+          "assignedLead": "R. Saravanan (QA Lead)"
+        }
+      ],
+      "totalQuotedINR": 685000,
+      "totalPaidINR": 0,
+      "estimatedDeliveryDate": "2026-12-15T15:47:57.718Z",
+      "isDemo": true,
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.718Z",
+      "updatedAt": "2026-11-17T15:47:57.718Z"
+    },
+    {
+      "_id": "6afc772decc9b8296588fa0b",
+      "projectCode": "CC-TN-2026-112",
+      "customerId": "6afc772decc9b8296588f9f9",
+      "manufacturerId": "6afc772decc9b8296588fa05",
+      "chassisListingId": "6afc772decc9b8296588fa0e",
+      "byocDetails": {
+        "isByoc": false,
+        "vinOrChassisNo": "MAT449102P2K00419",
+        "rcDocumentUrl": "",
+        "oemBrand": "Tata",
+        "modelYear": 2026
+      },
+      "vehicleType": "Bus",
+      "bodyCategory": "School",
+      "title": "54-Seater AIS-063 School Bus Fleet Build (Unit 01)",
+      "status": "In Production",
+      "currentStage": 5,
+      "pendingApprovalStage": null,
+      "nextMilestoneDueLabel": "Stage 6 Structural Frame Milestone",
+      "nextMilestoneDueAmountINR": 193500,
+      "version": 1,
+      "isLocked": true,
+      "stages": [
+        {
+          "stageNumber": 1,
+          "stageName": "Order Confirmed",
+          "status": "Completed",
+          "plannedDate": "2026-11-05T15:47:57.718Z",
+          "actualDate": "2026-11-05T15:47:57.718Z",
+          "delayReason": "",
+          "proofPhotos": [
+            "/src/assets/images/workshop_karur_bay_1794920940437.jpg"
+          ],
+          "qaChecklist": [
+            {
+              "label": "Order Confirmed Structural & Spec Audit",
+              "passed": true
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": true
+            }
+          ],
+          "assignedLead": "M. Elangovan (Master Welder)"
+        },
+        {
+          "stageNumber": 2,
+          "stageName": "Chassis Inspection",
+          "status": "Completed",
+          "plannedDate": "2026-11-08T15:47:57.718Z",
+          "actualDate": "2026-11-08T15:47:57.718Z",
+          "delayReason": "",
+          "proofPhotos": [
+            "/src/assets/images/workshop_karur_bay_1794920940437.jpg"
+          ],
+          "qaChecklist": [
+            {
+              "label": "Chassis Inspection Structural & Spec Audit",
+              "passed": true
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": true
+            }
+          ],
+          "assignedLead": "M. Elangovan (Master Welder)"
+        },
+        {
+          "stageNumber": 3,
+          "stageName": "Blueprint Approval",
+          "status": "Completed",
+          "plannedDate": "2026-11-11T15:47:57.718Z",
+          "actualDate": "2026-11-11T15:47:57.718Z",
+          "delayReason": "",
+          "proofPhotos": [
+            "/src/assets/images/workshop_karur_bay_1794920940437.jpg"
+          ],
+          "qaChecklist": [
+            {
+              "label": "Blueprint Approval Structural & Spec Audit",
+              "passed": true
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": true
+            }
+          ],
+          "assignedLead": "M. Elangovan (Master Welder)"
+        },
+        {
+          "stageNumber": 4,
+          "stageName": "Material Procurement",
+          "status": "Completed",
+          "plannedDate": "2026-11-14T15:47:57.718Z",
+          "actualDate": "2026-11-14T15:47:57.718Z",
+          "delayReason": "",
+          "proofPhotos": [
+            "/src/assets/images/workshop_karur_bay_1794920940437.jpg"
+          ],
+          "qaChecklist": [
+            {
+              "label": "Material Procurement Structural & Spec Audit",
+              "passed": true
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": true
+            }
+          ],
+          "assignedLead": "M. Elangovan (Master Welder)"
+        },
+        {
+          "stageNumber": 5,
+          "stageName": "Chassis Prep",
+          "status": "In Progress",
+          "plannedDate": "2026-11-17T15:47:57.718Z",
+          "actualDate": null,
+          "delayReason": "",
+          "proofPhotos": [],
+          "qaChecklist": [
+            {
+              "label": "Chassis Prep Structural & Spec Audit",
+              "passed": false
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": false
+            }
+          ],
+          "assignedLead": "M. Elangovan (Master Welder)"
+        },
+        {
+          "stageNumber": 6,
+          "stageName": "Structural Frame",
+          "status": "Pending",
+          "plannedDate": "2026-11-20T15:47:57.718Z",
+          "actualDate": null,
+          "delayReason": "",
+          "proofPhotos": [],
+          "qaChecklist": [
+            {
+              "label": "Structural Frame Structural & Spec Audit",
+              "passed": false
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": false
+            }
+          ],
+          "assignedLead": "M. Elangovan (Master Welder)"
+        },
+        {
+          "stageNumber": 7,
+          "stageName": "Body Shell",
+          "status": "Pending",
+          "plannedDate": "2026-11-23T15:47:57.718Z",
+          "actualDate": null,
+          "delayReason": "",
+          "proofPhotos": [],
+          "qaChecklist": [
+            {
+              "label": "Body Shell Structural & Spec Audit",
+              "passed": false
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": false
+            }
+          ],
+          "assignedLead": "M. Elangovan (Master Welder)"
+        },
+        {
+          "stageNumber": 8,
+          "stageName": "Panelling",
+          "status": "Pending",
+          "plannedDate": "2026-11-26T15:47:57.718Z",
+          "actualDate": null,
+          "delayReason": "",
+          "proofPhotos": [],
+          "qaChecklist": [
+            {
+              "label": "Panelling Structural & Spec Audit",
+              "passed": false
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": false
+            }
+          ],
+          "assignedLead": "R. Saravanan (QA Lead)"
+        },
+        {
+          "stageNumber": 9,
+          "stageName": "Interior / Exterior",
+          "status": "Pending",
+          "plannedDate": "2026-11-29T15:47:57.718Z",
+          "actualDate": null,
+          "delayReason": "",
+          "proofPhotos": [],
+          "qaChecklist": [
+            {
+              "label": "Interior / Exterior Structural & Spec Audit",
+              "passed": false
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": false
+            }
+          ],
+          "assignedLead": "R. Saravanan (QA Lead)"
+        },
+        {
+          "stageNumber": 10,
+          "stageName": "Electrical / Mechanical",
+          "status": "Pending",
+          "plannedDate": "2026-12-02T15:47:57.718Z",
+          "actualDate": null,
+          "delayReason": "",
+          "proofPhotos": [],
+          "qaChecklist": [
+            {
+              "label": "Electrical / Mechanical Structural & Spec Audit",
+              "passed": false
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": false
+            }
+          ],
+          "assignedLead": "R. Saravanan (QA Lead)"
+        },
+        {
+          "stageNumber": 11,
+          "stageName": "Paint & Livery",
+          "status": "Pending",
+          "plannedDate": "2026-12-05T15:47:57.718Z",
+          "actualDate": null,
+          "delayReason": "",
+          "proofPhotos": [],
+          "qaChecklist": [
+            {
+              "label": "Paint & Livery Structural & Spec Audit",
+              "passed": false
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": false
+            }
+          ],
+          "assignedLead": "R. Saravanan (QA Lead)"
+        },
+        {
+          "stageNumber": 12,
+          "stageName": "Internal QA",
+          "status": "Pending",
+          "plannedDate": "2026-12-08T15:47:57.718Z",
+          "actualDate": null,
+          "delayReason": "",
+          "proofPhotos": [],
+          "qaChecklist": [
+            {
+              "label": "Internal QA Structural & Spec Audit",
+              "passed": false
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": false
+            }
+          ],
+          "assignedLead": "R. Saravanan (QA Lead)"
+        },
+        {
+          "stageNumber": 13,
+          "stageName": "Customer PDI",
+          "status": "Pending",
+          "plannedDate": "2026-12-11T15:47:57.718Z",
+          "actualDate": null,
+          "delayReason": "",
+          "proofPhotos": [],
+          "qaChecklist": [
+            {
+              "label": "Customer PDI Structural & Spec Audit",
+              "passed": false
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": false
+            }
+          ],
+          "assignedLead": "R. Saravanan (QA Lead)"
+        },
+        {
+          "stageNumber": 14,
+          "stageName": "Delivery",
+          "status": "Pending",
+          "plannedDate": "2026-12-14T15:47:57.718Z",
+          "actualDate": null,
+          "delayReason": "",
+          "proofPhotos": [],
+          "qaChecklist": [
+            {
+              "label": "Delivery Structural & Spec Audit",
+              "passed": false
+            },
+            {
+              "label": "AIS Safety & Alignment Sign-off",
+              "passed": false
+            }
+          ],
+          "assignedLead": "R. Saravanan (QA Lead)"
+        }
+      ],
+      "totalQuotedINR": 1290000,
+      "totalPaidINR": 580500,
+      "estimatedDeliveryDate": "2026-12-08T15:47:57.718Z",
+      "isDemo": true,
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.718Z",
+      "updatedAt": "2026-11-17T15:47:57.718Z"
+    }
+  ],
+  "customizations": [
+    {
+      "projectId": "6afc772decc9b8296588fa09",
+      "customerId": "6afc772decc9b8296588f9f8",
+      "versionName": "v2.0 AC Sleeper Final",
+      "vehicleType": "Bus",
+      "bodyCategory": "Sleeper Coach",
+      "zones": {
+        "exterior": {
+          "bodyProfile": "Monocoque Aero High-Deck",
+          "frontFascia": "Volvo-Style Panoramic FRP Mask",
+          "panellingMaterial": "18-Gauge Galvannealed GI + Aluminium Skirt",
+          "liveryPrimaryHex": "#0F233C",
+          "liveryAccentHex": "#F28C28",
+          "lightingPackage": "LED Matrix DRL + Side Marker Array",
+          "deltaINR": 185000
+        },
+        "interior": {
+          "seatLayout": "2x1 Luxury Sleeper Berths (36 Berths)",
+          "upholstery": "Fire-Retardant Marine Leatherette",
+          "flooring": "3mm Tarkett Marine Anti-Skid Vinyl",
+          "acDucting": "32kW Roof-Mounted Subros AC + Reading Lamps",
+          "luggageRacks": "8.5 Cu.M Pass-Through Underbelly Boot",
+          "deltaINR": 420000
+        },
+        "functional": {
+          "seatOrPayloadCapacity": "36 Sleeper Berths + Driver Cabin",
+          "doorsAndExits": "Pneumatic JK Door + 4 Emergency Hatches",
+          "windowType": "Double-Glazed Tinted Toughened Bonded Glass",
+          "complianceKit": "AIS-052 + AIS-140 GPS + FDSS Engine Fire Suppression",
+          "deltaINR": 145000
+        },
+        "specialRequests": {
+          "notes": "Include USB-C 20W fast charging ports in every berth and CCTV DVR.",
+          "blueprintAttachmentUrl": "",
+          "deltaINR": 35000
+        }
+      },
+      "totalDeltaINR": 785000,
+      "model3DAssetUrl": null,
+      "isLocked": true,
+      "isDemo": true,
+      "_id": "6afc772decc9b8296588fa14",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.719Z",
+      "updatedAt": "2026-11-17T15:47:57.719Z"
+    }
+  ],
+  "budgetEstimates": [
+    {
+      "projectId": "6afc772decc9b8296588fa09",
+      "userId": "6afc772decc9b8296588f9f8",
+      "scenarioName": "Premium",
+      "maxBudgetCeilingINR": 2300000,
+      "taxRate": 0.18,
+      "contingencyPercent": 5,
+      "items": [
+        {
+          "category": "Structural Steel",
+          "description": "Tata YST-240 16 SWG Tubular Frame",
+          "qty": 2400,
+          "unit": "kg",
+          "unitPriceINR": 92,
+          "itemTotalINR": 220800,
+          "isMandatory": true,
+          "enabled": true
+        },
+        {
+          "category": "Aluminum/MS Sheets",
+          "description": "18-Gauge GI + Alucobond Roof Cladding",
+          "qty": 950,
+          "unit": "sq.ft",
+          "unitPriceINR": 165,
+          "itemTotalINR": 156750,
+          "isMandatory": true,
+          "enabled": true
+        },
+        {
+          "category": "Labour",
+          "description": "Fabrication, Welding & Coach Assembly",
+          "qty": 1,
+          "unit": "job",
+          "unitPriceINR": 340000,
+          "itemTotalINR": 340000,
+          "isMandatory": true,
+          "enabled": true
+        },
+        {
+          "category": "Seating",
+          "description": "36 Luxury Sleeper Berths w/ Partitions",
+          "qty": 36,
+          "unit": "berths",
+          "unitPriceINR": 14500,
+          "itemTotalINR": 522000,
+          "isMandatory": true,
+          "enabled": true
+        }
+      ],
+      "subtotalINR": 1848550,
+      "gstINR": 332739,
+      "contingencyINR": 92428,
+      "grandTotalINR": 2273717,
+      "priceSource": "Manufacturer Quoted",
+      "isDemo": true,
+      "_id": "6afc772decc9b8296588fa15",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.720Z",
+      "updatedAt": "2026-11-17T15:47:57.720Z"
+    }
+  ],
+  "quotations": [
+    {
+      "quoteCode": "QT-KCB-2026-041",
+      "projectId": "6afc772decc9b8296588fa09",
+      "customerId": "6afc772decc9b8296588f9f8",
+      "manufacturerId": "6afc772decc9b8296588fa03",
+      "version": 2,
+      "status": "Accepted",
+      "lineItems": [
+        {
+          "category": "Structure & Shell",
+          "label": "YST-240 Monocoque Tubular Frame & GI Skin",
+          "amountINR": 620000
+        },
+        {
+          "category": "Interior & Berths",
+          "label": "36 Luxury Sleeper Berths + Vinyl Flooring",
+          "amountINR": 690000
+        },
+        {
+          "category": "AC & Electrical",
+          "label": "32kW Roof AC + Multiplex Harness + USB-C",
+          "amountINR": 385000
+        },
+        {
+          "category": "Paint & Compliance",
+          "label": "2K PU Downdraft Paint + AIS-052 Kit",
+          "amountINR": 152458
+        }
+      ],
+      "excludedItems": [
+        "RTO Body Building Registration Fee"
+      ],
+      "steelGrade": "Tata YST-240 CRCA",
+      "steelGauge": "16 SWG Frame / 18 SWG GI Skin",
+      "warrantyMonths": 36,
+      "deliveryDays": 42,
+      "paymentMilestones": [
+        {
+          "label": "Order Confirmation (Stage 1)",
+          "percent": 15
+        },
+        {
+          "label": "Blueprint & Material Procurement (Stage 3-4)",
+          "percent": 30
+        },
+        {
+          "label": "Structural & Shell QA (Stage 6-8)",
+          "percent": 25
+        },
+        {
+          "label": "Paint & Final PDI (Stage 11-14)",
+          "percent": 30
+        }
+      ],
+      "subtotalINR": 1847458,
+      "gstINR": 332542,
+      "totalINR": 2180000,
+      "negotiationNotes": [
+        {
+          "authorRole": "customer",
+          "authorName": "Aravindhan K.",
+          "message": "Please include USB-C ports in all 36 berths within v2 quote."
+        },
+        {
+          "authorRole": "manufacturer",
+          "authorName": "Senthilnathan R.",
+          "message": "Included in Electrical line item; warranty extended to 36 months."
+        }
+      ],
+      "validUntil": "2026-12-02T15:47:57.721Z",
+      "isDemo": true,
+      "_id": "6afc772decc9b8296588fa16",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.721Z",
+      "updatedAt": "2026-11-17T15:47:57.721Z"
+    },
+    {
+      "quoteCode": "QT-NHBW-2026-088",
+      "projectId": "6afc772decc9b8296588fa0a",
+      "customerId": "6afc772decc9b8296588f9f8",
+      "manufacturerId": "6afc772decc9b8296588fa04",
+      "version": 1,
+      "status": "Sent",
+      "lineItems": [
+        {
+          "category": "Subframe & Cross-Members",
+          "label": "ISMC 125x65 Channel Subframe",
+          "amountINR": 185000
+        },
+        {
+          "category": "Container Shell",
+          "label": "14 SWG Corrugated Corten Steel Panels",
+          "amountINR": 265000
+        },
+        {
+          "category": "Flooring & Doors",
+          "label": "5mm Chequered Plate + Triple-Lock Rear Doors",
+          "amountINR": 78000
+        },
+        {
+          "category": "Paint & Anti-Rust",
+          "label": "Epoxy Primer + PU Enamel Finish",
+          "amountINR": 52508
+        }
+      ],
+      "excludedItems": [
+        "Hydraulic Tail-Lift"
+      ],
+      "steelGrade": "JSW Corten / IS-2062",
+      "steelGauge": "14 SWG Corrugated",
+      "warrantyMonths": 24,
+      "deliveryDays": 22,
+      "paymentMilestones": [
+        {
+          "label": "Advance (Stage 1)",
+          "percent": 25
+        },
+        {
+          "label": "Shell Completion (Stage 7)",
+          "percent": 45
+        },
+        {
+          "label": "Delivery PDI (Stage 14)",
+          "percent": 30
+        }
+      ],
+      "subtotalINR": 580508,
+      "gstINR": 104492,
+      "totalINR": 685000,
+      "negotiationNotes": [],
+      "validUntil": "2026-12-07T15:47:57.722Z",
+      "isDemo": true,
+      "_id": "6afc772decc9b8296588fa17",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.722Z",
+      "updatedAt": "2026-11-17T15:47:57.722Z"
+    },
+    {
+      "quoteCode": "QT-KFF-2026-052",
+      "projectId": "6afc772decc9b8296588fa0a",
+      "customerId": "6afc772decc9b8296588f9f8",
+      "manufacturerId": "6afc772decc9b8296588fa05",
+      "version": 1,
+      "status": "Sent",
+      "lineItems": [
+        {
+          "category": "Subframe & Cross-Members",
+          "label": "ISMC 125 Channel + Outriggers",
+          "amountINR": 192000
+        },
+        {
+          "category": "Container Shell",
+          "label": "16 SWG GI Corrugated Sidewalls",
+          "amountINR": 248000
+        },
+        {
+          "category": "Flooring & Doors",
+          "label": "4mm Chequered Plate + Container Lock",
+          "amountINR": 82000
+        },
+        {
+          "category": "Paint & Anti-Rust",
+          "label": "Epoxy Primer + PU Finish",
+          "amountINR": 71220
+        }
+      ],
+      "excludedItems": [
+        "Hydraulic Tail-Lift",
+        "Rear Underrun Protection Device"
+      ],
+      "steelGrade": "Tata IS-2062 Grade A",
+      "steelGauge": "16 SWG GI",
+      "warrantyMonths": 24,
+      "deliveryDays": 28,
+      "paymentMilestones": [
+        {
+          "label": "Advance (Stage 1)",
+          "percent": 20
+        },
+        {
+          "label": "Procurement (Stage 4)",
+          "percent": 30
+        },
+        {
+          "label": "Delivery (Stage 14)",
+          "percent": 50
+        }
+      ],
+      "subtotalINR": 593220,
+      "gstINR": 106780,
+      "totalINR": 700000,
+      "negotiationNotes": [],
+      "validUntil": "2026-12-07T15:47:57.723Z",
+      "isDemo": true,
+      "_id": "6afc772decc9b8296588fa18",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.723Z",
+      "updatedAt": "2026-11-17T15:47:57.723Z"
+    }
+  ],
+  "changeRequests": [
+    {
+      "projectId": "6afc772decc9b8296588fa09",
+      "requestedBy": "6afc772decc9b8296588f9f8",
+      "manufacturerId": "6afc772decc9b8296588fa03",
+      "title": "Upgrade Destination Board to Full-Color P5 LED Matrix",
+      "description": "Replace standard amber front destination board with high-brightness bilingual English/Tamil P5 LED display.",
+      "zoneAffected": "Exterior",
+      "costDeltaINR": 28500,
+      "deliveryDeltaDays": 2,
+      "version": 1,
+      "status": "Pending",
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "isDemo": true,
+      "_id": "6afc772decc9b8296588fa19",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.725Z",
+      "updatedAt": "2026-11-17T15:47:57.725Z"
+    }
+  ],
+  "payments": [
+    {
+      "receiptCode": "PAY-CC-2026-0091",
+      "projectId": "6afc772decc9b8296588fa09",
+      "customerId": "6afc772decc9b8296588f9f8",
+      "manufacturerId": "6afc772decc9b8296588fa03",
+      "milestoneName": "Order Confirmation & Blueprint Lock (Stages 1-3)",
+      "stageNumber": 1,
+      "amountINR": 545000,
+      "gateway": "razorpay",
+      "razorpayOrderId": "order_TNCC20260091",
+      "razorpayPaymentId": "pay_TNCC20260091",
+      "status": "Escrow Released",
+      "paidAt": "2026-10-23T15:47:57.725Z",
+      "isDemo": true,
+      "_id": "6afc772decc9b8296588fa1a",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.726Z",
+      "updatedAt": "2026-11-17T15:47:57.726Z"
+    },
+    {
+      "receiptCode": "PAY-CC-2026-0118",
+      "projectId": "6afc772decc9b8296588fa09",
+      "customerId": "6afc772decc9b8296588f9f8",
+      "manufacturerId": "6afc772decc9b8296588fa03",
+      "milestoneName": "Material Procurement & Structural Frame QA (Stages 4-6)",
+      "stageNumber": 6,
+      "amountINR": 763000,
+      "gateway": "razorpay",
+      "razorpayOrderId": "order_TNCC20260118",
+      "razorpayPaymentId": "pay_TNCC20260118",
+      "status": "Captured",
+      "paidAt": "2026-11-09T15:47:57.728Z",
+      "isDemo": true,
+      "_id": "6afc772decc9b8296588fa1b",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.728Z",
+      "updatedAt": "2026-11-17T15:47:57.728Z"
+    }
+  ],
+  "workers": [
+    {
+      "manufacturerId": "6afc772decc9b8296588fa03",
+      "fullName": "M. Elangovan",
+      "department": "Welding",
+      "skillGrade": "Master",
+      "dailyWageINR": 1350,
+      "monthlySalaryINR": 35100,
+      "attendanceDays": 26,
+      "assignedProjectId": "6afc772decc9b8296588fa09",
+      "status": "Active",
+      "isDemo": true,
+      "_id": "6afc772decc9b8296588fa1c",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.729Z",
+      "updatedAt": "2026-11-17T15:47:57.729Z"
+    },
+    {
+      "manufacturerId": "6afc772decc9b8296588fa03",
+      "fullName": "K. Vigneshwaran",
+      "department": "Fabrication",
+      "skillGrade": "Senior",
+      "dailyWageINR": 1100,
+      "monthlySalaryINR": 28600,
+      "attendanceDays": 25,
+      "assignedProjectId": "6afc772decc9b8296588fa09",
+      "status": "Active",
+      "isDemo": true,
+      "_id": "6afc772decc9b8296588fa1d",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.730Z",
+      "updatedAt": "2026-11-17T15:47:57.730Z"
+    },
+    {
+      "manufacturerId": "6afc772decc9b8296588fa03",
+      "fullName": "R. Saravanan",
+      "department": "QA",
+      "skillGrade": "Master",
+      "dailyWageINR": 1450,
+      "monthlySalaryINR": 37700,
+      "attendanceDays": 26,
+      "assignedProjectId": "6afc772decc9b8296588fa09",
+      "status": "Active",
+      "isDemo": true,
+      "_id": "6afc772decc9b8296588fa1e",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.730Z",
+      "updatedAt": "2026-11-17T15:47:57.730Z"
+    },
+    {
+      "manufacturerId": "6afc772decc9b8296588fa03",
+      "fullName": "S. Muthukumar",
+      "department": "Painting",
+      "skillGrade": "Senior",
+      "dailyWageINR": 1200,
+      "monthlySalaryINR": 31200,
+      "attendanceDays": 24,
+      "assignedProjectId": null,
+      "status": "Active",
+      "isDemo": true,
+      "_id": "6afc772decc9b8296588fa1f",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.731Z",
+      "updatedAt": "2026-11-17T15:47:57.731Z"
+    },
+    {
+      "manufacturerId": "6afc772decc9b8296588fa04",
+      "fullName": "P. Arumugam (Namakkal Only)",
+      "department": "Welding",
+      "skillGrade": "Master",
+      "dailyWageINR": 1400,
+      "monthlySalaryINR": 36400,
+      "attendanceDays": 26,
+      "assignedProjectId": "6afc772decc9b8296588fa0a",
+      "status": "Active",
+      "isDemo": true,
+      "_id": "6afc772decc9b8296588fa20",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.732Z",
+      "updatedAt": "2026-11-17T15:47:57.732Z"
+    }
+  ],
+  "inventories": [
+    {
+      "manufacturerId": "6afc772decc9b8296588fa03",
+      "sku": "KCB-STL-16SWG",
+      "itemName": "Tata YST-240 16 SWG Tubular Box (50x50mm)",
+      "category": "Tubular Steel",
+      "unit": "lengths (6m)",
+      "stockQty": 142,
+      "reorderLevel": 50,
+      "unitCostINR": 1480,
+      "allocatedProjects": [
+        {
+          "projectId": "6afc772decc9b8296588fa09",
+          "qtyAllocated": 64
+        }
+      ],
+      "isDemo": true,
+      "_id": "6afc772decc9b8296588fa21",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.732Z",
+      "updatedAt": "2026-11-17T15:47:57.732Z"
+    },
+    {
+      "manufacturerId": "6afc772decc9b8296588fa03",
+      "sku": "KCB-SHT-18GI",
+      "itemName": "JSW 18-Gauge Galvannealed GI Sheet (8x4ft)",
+      "category": "MS/GI Sheets",
+      "unit": "sheets",
+      "stockQty": 28,
+      "reorderLevel": 35,
+      "unitCostINR": 2150,
+      "allocatedProjects": [
+        {
+          "projectId": "6afc772decc9b8296588fa09",
+          "qtyAllocated": 22
+        }
+      ],
+      "isDemo": true,
+      "_id": "6afc772decc9b8296588fa22",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.733Z",
+      "updatedAt": "2026-11-17T15:47:57.733Z"
+    },
+    {
+      "manufacturerId": "6afc772decc9b8296588fa03",
+      "sku": "KCB-ELE-MLTX",
+      "itemName": "AIS-052 Multiplex Bus Wiring Harness Loom",
+      "category": "Wiring Harnesses",
+      "unit": "sets",
+      "stockQty": 9,
+      "reorderLevel": 4,
+      "unitCostINR": 28500,
+      "allocatedProjects": [
+        {
+          "projectId": "6afc772decc9b8296588fa09",
+          "qtyAllocated": 1
+        }
+      ],
+      "isDemo": true,
+      "_id": "6afc772decc9b8296588fa23",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.734Z",
+      "updatedAt": "2026-11-17T15:47:57.734Z"
+    },
+    {
+      "manufacturerId": "6afc772decc9b8296588fa04",
+      "sku": "NHBW-CRTN-14",
+      "itemName": "Corten 14 SWG Corrugated Container Panel",
+      "category": "MS/GI Sheets",
+      "unit": "panels",
+      "stockQty": 96,
+      "reorderLevel": 30,
+      "unitCostINR": 3400,
+      "allocatedProjects": [],
+      "isDemo": true,
+      "_id": "6afc772decc9b8296588fa24",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.734Z",
+      "updatedAt": "2026-11-17T15:47:57.734Z"
+    }
+  ],
+  "featureFlags": [
+    {
+      "key": "ENABLE_RAZORPAY_LIVE",
+      "label": "Razorpay Milestone Escrow",
+      "description": "Enables milestone escrow payment intents and receipt generation across active builds.",
+      "enabled": true,
+      "rolloutPercent": 100,
+      "targetRoles": [
+        "CUSTOMER",
+        "MANUFACTURER"
+      ],
+      "usageCount": 142,
+      "updatedBy": "6afc772decc9b8296588f9f4",
+      "isDemo": true,
+      "_id": "6afc772decc9b8296588fa25",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.735Z",
+      "updatedAt": "2026-11-17T15:47:57.735Z"
+    },
+    {
+      "key": "ENABLE_TAMIL_BETA",
+      "label": "Tamil (ta) Localization Beta",
+      "description": "Exposes Tamil language switch in navigation and bilingual UI copy across customer flows.",
+      "enabled": true,
+      "rolloutPercent": 100,
+      "targetRoles": [
+        "CUSTOMER",
+        "MANUFACTURER",
+        "ADMIN"
+      ],
+      "usageCount": 89,
+      "updatedBy": "6afc772decc9b8296588f9f4",
+      "isDemo": true,
+      "_id": "6afc772decc9b8296588fa26",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.735Z",
+      "updatedAt": "2026-11-17T15:47:57.735Z"
+    },
+    {
+      "key": "ENABLE_AI_MATCHING",
+      "label": "Smart Workshop Matching",
+      "description": "Prioritizes workshops by district bay availability, lead time, and AIS certification match.",
+      "enabled": true,
+      "rolloutPercent": 100,
+      "targetRoles": [
+        "CUSTOMER"
+      ],
+      "usageCount": 64,
+      "updatedBy": "6afc772decc9b8296588f9f4",
+      "isDemo": true,
+      "_id": "6afc772decc9b8296588fa27",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.736Z",
+      "updatedAt": "2026-11-17T15:47:57.736Z"
+    }
+  ],
+  "adminLogs": [
+    {
+      "actorId": "6afc772decc9b8296588f9f4",
+      "actorRole": "SUPER_ADMIN",
+      "action": "MANUFACTURER_VERIFIED",
+      "targetCollection": "manufacturers",
+      "targetId": "6afc772decc9b8296588fa03",
+      "summary": "Verified GSTIN 33AAACK4821M1Z4 & AIS-052 bay accreditation for Karur Coach Builders.",
+      "metadata": {
+        "district": "Karur",
+        "bays": 14
+      },
+      "ipAddress": "127.0.0.1",
+      "isDemo": true,
+      "_id": "6afc772decc9b8296588fa28",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.737Z",
+      "updatedAt": "2026-11-17T15:47:57.737Z"
+    }
+  ],
+  "notifications": [
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "APPROVAL_NEEDED",
+      "title": "Stage 8 Panelling QA Ready for Sign-off",
+      "body": "Karur Coach Builders uploaded Stage 8 stretch-sheet riveting proof for CC-TN-2026-104.",
+      "link": "/dashboard/customer",
+      "read": true,
+      "metadata": {
+        "projectId": "6afc772decc9b8296588fa09",
+        "stageNumber": 8
+      },
+      "isDemo": true,
+      "_id": "6afc772decc9b8296588fa2c",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.740Z",
+      "updatedAt": "2026-11-21T07:26:01.306Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "QUOTE_UPDATE",
+      "title": "New Quote Received from Namakkal Heavy Body Works",
+      "body": "QT-NHBW-2026-088 submitted at ₹6,85,000 (22 days delivery) for your 32-Ft Container build.",
+      "link": "/compare",
+      "read": true,
+      "metadata": {
+        "quoteCode": "QT-NHBW-2026-088"
+      },
+      "isDemo": true,
+      "_id": "6afc772decc9b8296588fa2d",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.741Z",
+      "updatedAt": "2026-11-21T07:26:01.308Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "CHASSIS_PRICE_DROP",
+      "title": "Test Socket Price Drop",
+      "body": "Ashok Leyland 12M reduced by ₹45,000",
+      "link": "/dashboard/customer",
+      "read": true,
+      "metadata": {},
+      "isDemo": false,
+      "_id": "6afc772decc9b8296588fa31",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.802Z",
+      "updatedAt": "2026-11-21T07:26:01.309Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "CHASSIS_PRICE_DROP",
+      "title": "Price Drop Alert: Ashok Leyland AVTR 2820 6x2 Haulage Chassis Cab",
+      "body": "Ex-showroom price dropped by ₹45,000 to ₹31,35,000 (matched \"28T+ Haulage Lorry Chassis (Ashok Leyland / Mahindra)\").",
+      "link": "/chassis",
+      "read": true,
+      "metadata": {
+        "chassisListingId": "6afc772decc9b8296588fa10",
+        "newPrice": 3135000,
+        "oldPrice": 3180000
+      },
+      "isDemo": false,
+      "_id": "6afc79db56f2491c217f1cec",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:59:23.780Z",
+      "updatedAt": "2026-11-21T07:26:01.310Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "CHASSIS_PRICE_DROP",
+      "title": "Price Drop Alert: Ashok Leyland AVTR 2820 6x2 Haulage Chassis Cab",
+      "body": "Ex-showroom price dropped by ₹45,000 to ₹30,90,000 (matched \"28T+ Haulage Lorry Chassis (Ashok Leyland / Mahindra)\").",
+      "link": "/chassis",
+      "read": true,
+      "metadata": {
+        "chassisListingId": "6afc772decc9b8296588fa10",
+        "newPrice": 3090000,
+        "oldPrice": 3135000
+      },
+      "isDemo": false,
+      "_id": "6afc79de56f2491c217f1ced",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:59:26.344Z",
+      "updatedAt": "2026-11-21T07:26:01.312Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "CHASSIS_PRICE_DROP",
+      "title": "Price Drop Alert: Ashok Leyland AVTR 2820 6x2 Haulage Chassis Cab",
+      "body": "Ex-showroom price dropped by ₹45,000 to ₹30,45,000 (matched \"28T+ Haulage Lorry Chassis (Ashok Leyland / Mahindra)\").",
+      "link": "/chassis",
+      "read": true,
+      "metadata": {
+        "chassisListingId": "6afc772decc9b8296588fa10",
+        "newPrice": 3045000,
+        "oldPrice": 3090000
+      },
+      "isDemo": false,
+      "_id": "6afc79df56f2491c217f1cee",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:59:27.510Z",
+      "updatedAt": "2026-11-21T07:26:01.317Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "CHASSIS_PRICE_DROP",
+      "title": "Price Drop Alert: Ashok Leyland AVTR 2820 6x2 Haulage Chassis Cab",
+      "body": "Ex-showroom price dropped by ₹45,000 to ₹30,00,000 (matched \"28T+ Haulage Lorry Chassis (Ashok Leyland / Mahindra)\").",
+      "link": "/chassis",
+      "read": true,
+      "metadata": {
+        "chassisListingId": "6afc772decc9b8296588fa10",
+        "newPrice": 3000000,
+        "oldPrice": 3045000
+      },
+      "isDemo": false,
+      "_id": "6afc79e056f2491c217f1cef",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:59:28.611Z",
+      "updatedAt": "2026-11-21T07:26:01.319Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "CHASSIS_PRICE_DROP",
+      "title": "Price Drop Alert: Ashok Leyland AVTR 2820 6x2 Haulage Chassis Cab",
+      "body": "Ex-showroom price dropped by ₹45,000 to ₹29,55,000 (matched \"28T+ Haulage Lorry Chassis (Ashok Leyland / Mahindra)\").",
+      "link": "/chassis",
+      "read": true,
+      "metadata": {
+        "chassisListingId": "6afc772decc9b8296588fa10",
+        "newPrice": 2955000,
+        "oldPrice": 3000000
+      },
+      "isDemo": false,
+      "_id": "6afc79e056f2491c217f1cf0",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:59:28.930Z",
+      "updatedAt": "2026-11-21T07:26:01.320Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "CHASSIS_PRICE_DROP",
+      "title": "Price Drop Alert: Ashok Leyland 12M FE Viking Sleeper Cowl",
+      "body": "Ex-showroom price dropped by ₹45,000 to ₹24,35,000 (matched \"Bus Cowls under ₹26L (Diesel)\").",
+      "link": "/chassis",
+      "read": true,
+      "metadata": {
+        "chassisListingId": "6afc772decc9b8296588fa0c",
+        "newPrice": 2435000,
+        "oldPrice": 2480000
+      },
+      "isDemo": false,
+      "_id": "6afc79e156f2491c217f1cf1",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:59:29.317Z",
+      "updatedAt": "2026-11-21T07:26:01.322Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "CHASSIS_PRICE_DROP",
+      "title": "Price Drop Alert: Ashok Leyland 12M FE Viking Sleeper Cowl",
+      "body": "Ex-showroom price dropped by ₹45,000 to ₹23,90,000 (matched \"Bus Cowls under ₹26L (Diesel)\").",
+      "link": "/chassis",
+      "read": true,
+      "metadata": {
+        "chassisListingId": "6afc772decc9b8296588fa0c",
+        "newPrice": 2390000,
+        "oldPrice": 2435000
+      },
+      "isDemo": false,
+      "_id": "6afc79e156f2491c217f1cf2",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:59:29.518Z",
+      "updatedAt": "2026-11-21T07:26:01.325Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "CHASSIS_PRICE_DROP",
+      "title": "Price Drop Alert: Ashok Leyland 12M FE Viking Sleeper Cowl",
+      "body": "Ex-showroom price dropped by ₹45,000 to ₹23,45,000 (matched \"Bus Cowls under ₹26L (Diesel)\").",
+      "link": "/chassis",
+      "read": true,
+      "metadata": {
+        "chassisListingId": "6afc772decc9b8296588fa0c",
+        "newPrice": 2345000,
+        "oldPrice": 2390000
+      },
+      "isDemo": false,
+      "_id": "6afc79e156f2491c217f1cf3",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:59:29.759Z",
+      "updatedAt": "2026-11-21T07:26:01.326Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "CHASSIS_PRICE_DROP",
+      "title": "Price Drop Alert: Ashok Leyland 12M FE Viking Sleeper Cowl",
+      "body": "Ex-showroom price dropped by ₹45,000 to ₹23,00,000 (matched \"Bus Cowls under ₹26L (Diesel)\").",
+      "link": "/chassis",
+      "read": true,
+      "metadata": {
+        "chassisListingId": "6afc772decc9b8296588fa0c",
+        "newPrice": 2300000,
+        "oldPrice": 2345000
+      },
+      "isDemo": false,
+      "_id": "6afc79e156f2491c217f1cf4",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:59:29.893Z",
+      "updatedAt": "2026-11-21T07:26:01.327Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "CHASSIS_PRICE_DROP",
+      "title": "Price Drop Alert: Ashok Leyland 12M FE Viking Sleeper Cowl",
+      "body": "Ex-showroom price dropped by ₹45,000 to ₹22,55,000 (matched \"Bus Cowls under ₹26L (Diesel)\").",
+      "link": "/chassis",
+      "read": true,
+      "metadata": {
+        "chassisListingId": "6afc772decc9b8296588fa0c",
+        "newPrice": 2255000,
+        "oldPrice": 2300000
+      },
+      "isDemo": false,
+      "_id": "6afc79e256f2491c217f1cf5",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:59:30.076Z",
+      "updatedAt": "2026-11-21T07:26:01.328Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "CHASSIS_PRICE_DROP",
+      "title": "Price Drop Alert: Ashok Leyland 12M FE Viking Sleeper Cowl",
+      "body": "Ex-showroom price dropped by ₹45,000 to ₹22,10,000 (matched \"Bus Cowls under ₹26L (Diesel)\").",
+      "link": "/chassis",
+      "read": true,
+      "metadata": {
+        "chassisListingId": "6afc772decc9b8296588fa0c",
+        "newPrice": 2210000,
+        "oldPrice": 2255000
+      },
+      "isDemo": false,
+      "_id": "6afc79e256f2491c217f1cf6",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:59:30.191Z",
+      "updatedAt": "2026-11-21T07:26:01.332Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "CHASSIS_PRICE_DROP",
+      "title": "Price Drop Alert: Ashok Leyland 12M FE Viking Sleeper Cowl",
+      "body": "Ex-showroom price dropped by ₹45,000 to ₹21,65,000 (matched \"Bus Cowls under ₹26L (Diesel)\").",
+      "link": "/chassis",
+      "read": true,
+      "metadata": {
+        "chassisListingId": "6afc772decc9b8296588fa0c",
+        "newPrice": 2165000,
+        "oldPrice": 2210000
+      },
+      "isDemo": false,
+      "_id": "6afc79e256f2491c217f1cf7",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:59:30.402Z",
+      "updatedAt": "2026-11-21T07:26:01.333Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "CHASSIS_PRICE_DROP",
+      "title": "Price Drop Alert: Ashok Leyland 12M FE Viking Sleeper Cowl",
+      "body": "Ex-showroom price dropped by ₹45,000 to ₹21,20,000 (matched \"Bus Cowls under ₹26L (Diesel)\").",
+      "link": "/chassis",
+      "read": true,
+      "metadata": {
+        "chassisListingId": "6afc772decc9b8296588fa0c",
+        "newPrice": 2120000,
+        "oldPrice": 2165000
+      },
+      "isDemo": false,
+      "_id": "6afc79e256f2491c217f1cf8",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:59:30.587Z",
+      "updatedAt": "2026-11-21T07:26:01.334Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "CHASSIS_PRICE_DROP",
+      "title": "Price Drop Alert: Ashok Leyland 12M FE Viking Sleeper Cowl",
+      "body": "Ex-showroom price dropped by ₹45,000 to ₹20,75,000 (matched \"Bus Cowls under ₹26L (Diesel)\").",
+      "link": "/chassis",
+      "read": true,
+      "metadata": {
+        "chassisListingId": "6afc772decc9b8296588fa0c",
+        "newPrice": 2075000,
+        "oldPrice": 2120000
+      },
+      "isDemo": false,
+      "_id": "6afc79e256f2491c217f1cf9",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:59:30.801Z",
+      "updatedAt": "2026-11-21T07:26:01.335Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "CHASSIS_PRICE_DROP",
+      "title": "Price Drop Alert: Tata LPO 1618/62 School & Staff Bus Cowl",
+      "body": "Ex-showroom price dropped by ₹45,000 to ₹22,45,000 (matched \"Bus Cowls under ₹26L (Diesel)\").",
+      "link": "/chassis",
+      "read": true,
+      "metadata": {
+        "chassisListingId": "6afc772decc9b8296588fa0e",
+        "newPrice": 2245000,
+        "oldPrice": 2290000
+      },
+      "isDemo": false,
+      "_id": "6afc79e356f2491c217f1cfa",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:59:31.197Z",
+      "updatedAt": "2026-11-21T07:26:01.337Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "CHASSIS_PRICE_DROP",
+      "title": "Price Drop Alert: Tata LPO 1618/62 School & Staff Bus Cowl",
+      "body": "Ex-showroom price dropped by ₹45,000 to ₹22,00,000 (matched \"Bus Cowls under ₹26L (Diesel)\").",
+      "link": "/chassis",
+      "read": true,
+      "metadata": {
+        "chassisListingId": "6afc772decc9b8296588fa0e",
+        "newPrice": 2200000,
+        "oldPrice": 2245000
+      },
+      "isDemo": false,
+      "_id": "6afc79e356f2491c217f1cfb",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:59:31.675Z",
+      "updatedAt": "2026-11-21T07:26:01.338Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "CHASSIS_PRICE_DROP",
+      "title": "Price Drop Alert: Tata LPO 1618/62 School & Staff Bus Cowl",
+      "body": "Ex-showroom price dropped by ₹45,000 to ₹21,55,000 (matched \"Bus Cowls under ₹26L (Diesel)\").",
+      "link": "/chassis",
+      "read": true,
+      "metadata": {
+        "chassisListingId": "6afc772decc9b8296588fa0e",
+        "newPrice": 2155000,
+        "oldPrice": 2200000
+      },
+      "isDemo": false,
+      "_id": "6afc79e356f2491c217f1cfc",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:59:31.713Z",
+      "updatedAt": "2026-11-21T07:26:01.339Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "CHASSIS_PRICE_DROP",
+      "title": "Price Drop Alert: Tata LPO 1618/62 School & Staff Bus Cowl",
+      "body": "Ex-showroom price dropped by ₹45,000 to ₹21,10,000 (matched \"Bus Cowls under ₹26L (Diesel)\").",
+      "link": "/chassis",
+      "read": true,
+      "metadata": {
+        "chassisListingId": "6afc772decc9b8296588fa0e",
+        "newPrice": 2110000,
+        "oldPrice": 2155000
+      },
+      "isDemo": false,
+      "_id": "6afc79e356f2491c217f1cfd",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:59:31.801Z",
+      "updatedAt": "2026-11-21T07:26:01.340Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "CHASSIS_PRICE_DROP",
+      "title": "Price Drop Alert: Tata LPO 1618/62 School & Staff Bus Cowl",
+      "body": "Ex-showroom price dropped by ₹45,000 to ₹20,65,000 (matched \"Bus Cowls under ₹26L (Diesel)\").",
+      "link": "/chassis",
+      "read": true,
+      "metadata": {
+        "chassisListingId": "6afc772decc9b8296588fa0e",
+        "newPrice": 2065000,
+        "oldPrice": 2110000
+      },
+      "isDemo": false,
+      "_id": "6afc79e456f2491c217f1cfe",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:59:32.041Z",
+      "updatedAt": "2026-11-21T07:26:01.342Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "CHASSIS_PRICE_DROP",
+      "title": "Price Drop Alert: Tata LPO 1618/62 School & Staff Bus Cowl",
+      "body": "Ex-showroom price dropped by ₹45,000 to ₹20,20,000 (matched \"Bus Cowls under ₹26L (Diesel)\").",
+      "link": "/chassis",
+      "read": true,
+      "metadata": {
+        "chassisListingId": "6afc772decc9b8296588fa0e",
+        "newPrice": 2020000,
+        "oldPrice": 2065000
+      },
+      "isDemo": false,
+      "_id": "6afc79e456f2491c217f1cff",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:59:32.286Z",
+      "updatedAt": "2026-11-21T07:26:01.343Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "CHASSIS_PRICE_DROP",
+      "title": "Price Drop Alert: Tata LPO 1618/62 School & Staff Bus Cowl",
+      "body": "Ex-showroom price dropped by ₹45,000 to ₹19,75,000 (matched \"Bus Cowls under ₹26L (Diesel)\").",
+      "link": "/chassis",
+      "read": true,
+      "metadata": {
+        "chassisListingId": "6afc772decc9b8296588fa0e",
+        "newPrice": 1975000,
+        "oldPrice": 2020000
+      },
+      "isDemo": false,
+      "_id": "6afc79e856f2491c217f1d00",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:59:36.354Z",
+      "updatedAt": "2026-11-21T07:26:01.344Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "CHASSIS_PRICE_DROP",
+      "title": "Test Socket Price Drop",
+      "body": "Ashok Leyland 12M reduced by ₹45,000",
+      "link": "/dashboard/customer",
+      "read": true,
+      "metadata": {},
+      "isDemo": false,
+      "_id": "6afc7a13ea131e584b5980ed",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T16:00:19.191Z",
+      "updatedAt": "2026-11-21T07:26:01.345Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "CHASSIS_PRICE_DROP",
+      "title": "Test Socket Price Drop",
+      "body": "Ashok Leyland 12M reduced by ₹45,000",
+      "link": "/dashboard/customer",
+      "read": true,
+      "metadata": {},
+      "isDemo": false,
+      "_id": "6afc7a3cdce3a3030db90789",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T16:01:00.986Z",
+      "updatedAt": "2026-11-21T07:26:01.348Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "CHASSIS_PRICE_DROP",
+      "title": "Test Socket Price Drop",
+      "body": "Ashok Leyland 12M reduced by ₹45,000",
+      "link": "/dashboard/customer",
+      "read": true,
+      "metadata": {},
+      "isDemo": false,
+      "_id": "6afc7cab0e1e61f1c7080af6",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T16:11:23.890Z",
+      "updatedAt": "2026-11-21T07:26:01.351Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "CHASSIS_PRICE_DROP",
+      "title": "Test Socket Price Drop",
+      "body": "Ashok Leyland 12M reduced by ₹45,000",
+      "link": "/dashboard/customer",
+      "read": true,
+      "metadata": {},
+      "isDemo": false,
+      "_id": "6afc7cd55810e6644e6154fd",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T16:12:05.005Z",
+      "updatedAt": "2026-11-21T07:26:01.354Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "CHASSIS_PRICE_DROP",
+      "title": "Test Socket Price Drop",
+      "body": "Ashok Leyland 12M reduced by ₹45,000",
+      "link": "/dashboard/customer",
+      "read": true,
+      "metadata": {},
+      "isDemo": false,
+      "_id": "6afc8643b041a5731e5cad46",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T16:52:19.503Z",
+      "updatedAt": "2026-11-21T07:26:01.355Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "CHASSIS_PRICE_DROP",
+      "title": "Test Socket Price Drop",
+      "body": "Ashok Leyland 12M reduced by ₹45,000",
+      "link": "/dashboard/customer",
+      "read": true,
+      "metadata": {},
+      "isDemo": false,
+      "_id": "6afc8b51c5212fff1d2d81e8",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T17:13:53.686Z",
+      "updatedAt": "2026-11-21T07:26:01.358Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "CHASSIS_PRICE_DROP",
+      "title": "Test Socket Price Drop",
+      "body": "Ashok Leyland 12M reduced by ₹45,000",
+      "link": "/dashboard/customer",
+      "read": false,
+      "metadata": {},
+      "isDemo": false,
+      "_id": "6b014cec83f8980b1ecc0523",
+      "isDeleted": false,
+      "createdAt": "2026-11-21T07:49:00.414Z",
+      "updatedAt": "2026-11-21T07:49:00.414Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "type": "CHASSIS_PRICE_DROP",
+      "title": "Test Socket Price Drop",
+      "body": "Ashok Leyland 12M reduced by ₹45,000",
+      "link": "/dashboard/customer",
+      "read": false,
+      "metadata": {},
+      "isDemo": false,
+      "_id": "6b0717d84b759097613fa3bb",
+      "isDeleted": false,
+      "createdAt": "2026-11-25T17:16:08.400Z",
+      "updatedAt": "2026-11-25T17:16:08.400Z"
+    }
+  ],
+  "savedSearches": [
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "name": "Bus Cowls under ₹26L (Diesel)",
+      "filters": {
+        "vehicleType": "Bus",
+        "oemBrand": "All",
+        "fuelType": "Diesel",
+        "maxPriceINR": 2600000,
+        "minGvwKg": 15000
+      },
+      "alertEnabled": true,
+      "lastMatchCount": 2,
+      "isDemo": true,
+      "_id": "6afc772decc9b8296588fa29",
+      "isDeleted": true,
+      "createdAt": "2026-11-17T15:47:57.738Z",
+      "updatedAt": "2026-11-21T07:27:31.932Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "name": "28T+ Haulage Lorry Chassis (Ashok Leyland / Mahindra)",
+      "filters": {
+        "vehicleType": "Lorry",
+        "oemBrand": "All",
+        "fuelType": "Diesel",
+        "maxPriceINR": 3500000,
+        "minGvwKg": 28000
+      },
+      "alertEnabled": true,
+      "lastMatchCount": 2,
+      "isDemo": true,
+      "_id": "6afc772decc9b8296588fa2a",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.738Z",
+      "updatedAt": "2026-11-17T15:47:57.738Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "name": "All · All ≤ ₹55,00,000",
+      "filters": {
+        "vehicleType": "All",
+        "oemBrand": "All",
+        "fuelType": "All",
+        "maxPriceINR": 5500000,
+        "minGvwKg": 0
+      },
+      "alertEnabled": true,
+      "lastMatchCount": 8,
+      "isDemo": false,
+      "_id": "6b01480cf24c8dd0d836d05c",
+      "isDeleted": false,
+      "createdAt": "2026-11-21T07:28:12.103Z",
+      "updatedAt": "2026-11-21T07:28:12.103Z"
+    }
+  ],
+  "chassisEnquiries": [],
+  "ownedChassis": [
+    {
+      "customerId": "6afc772decc9b8296588f9f8",
+      "chassisNumber": "MB1AVTR28PNB88210",
+      "oemBrand": "Ashok Leyland",
+      "modelName": "AVTR 2820 6x2 Cowl (Owned)",
+      "modelYear": 2025,
+      "wheelbaseMm": 5400,
+      "rcFileName": "TN38-BYOC-RC-2025.pdf",
+      "rcDataUrl": "",
+      "conditionNotes": "Zero rust on main ladder rails; delivered directly to Coimbatore yard with 120 km odometer.",
+      "status": "In Build",
+      "isDemo": true,
+      "_id": "6afc772decc9b8296588fa2b",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.739Z",
+      "updatedAt": "2026-11-17T15:47:57.739Z"
+    }
+  ],
+  "activityLogs": [
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "projectId": "6afc772decc9b8296588fa09",
+      "actorName": "Elangovan M. (Supervisor)",
+      "actorRole": "SUPERVISOR",
+      "action": "STAGE_MEDIA_UPLOADED",
+      "summary": "Uploaded Stage 8 Panelling rivet alignment photos for CC-TN-2026-104.",
+      "isDemo": true,
+      "_id": "6afc772decc9b8296588fa2e",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.742Z",
+      "updatedAt": "2026-11-17T15:47:57.742Z"
+    },
+    {
+      "userId": "6afc772decc9b8296588f9f8",
+      "projectId": "6afc772decc9b8296588fa09",
+      "actorName": "Aravindhan Krishnamurthy",
+      "actorRole": "FLEET_OPERATOR",
+      "action": "MILESTONE_PAYMENT_CAPTURED",
+      "summary": "Paid ₹7,63,000 via Razorpay Milestone Escrow (PAY-CC-2026-0118).",
+      "isDemo": true,
+      "_id": "6afc772decc9b8296588fa2f",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.743Z",
+      "updatedAt": "2026-11-17T15:47:57.743Z"
+    }
+  ],
+  "messages": [
+    {
+      "threadId": "project:6afc772decc9b8296588fa09",
+      "projectId": "6afc772decc9b8296588fa09",
+      "senderId": "6afc772decc9b8296588f9f8",
+      "recipientUserId": "6afc772decc9b8296588f9f8",
+      "senderName": "Gopinath M. (Karur Coach Builders)",
+      "senderRole": "PROJECT_MANAGER",
+      "body": "Stage 8 exterior GI panelling completed. Please review the riveting photos and approve to start interior berth mounting.",
+      "readBy": [],
+      "isDemo": true,
+      "_id": "6afc772decc9b8296588fa30",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T15:47:57.744Z",
+      "updatedAt": "2026-11-17T15:47:57.744Z"
+    }
+  ],
+  "cmsConfigs": [
+    {
+      "key": "homepage_main",
+      "status": "Published",
+      "heroHeadline": "Your Chassis. Your Vision. Our Manufacturing Network.",
+      "heroSubtext": "Build Smarter. Customize Better. Drive Further. Configure AIS-052 & CMVR-compliant bus coaches and commercial lorry bodies, compare normalized workshop quotes, and track 14-stage fabrication across Tamil Nadu.",
+      "bannerText": "Karur, Namakkal, Coimbatore, Erode, Salem & Chennai Manufacturing Network",
+      "sectionVisibility": {
+        "hero": true,
+        "overview": true,
+        "categories": true,
+        "featuredWorkshops": true,
+        "districtMap": true,
+        "howItWorks": true,
+        "budgetPreview": true,
+        "constructionJourney": true,
+        "whyChassiscraft": true,
+        "testimonials": true,
+        "faq": true,
+        "finalCta": true
+      },
+      "featuredManufacturerIds": [
+        "6afc772decc9b8296588fa03",
+        "6afc772decc9b8296588fa04",
+        "6afc772decc9b8296588fa07",
+        "6afc772decc9b8296588fa05",
+        "6afc772decc9b8296588fa06",
+        "6afc772decc9b8296588fa08"
+      ],
+      "vehicleCategories": [
+        {
+          "id": "sleeper-coach",
+          "vehicleType": "Bus",
+          "name": "Sleeper Coach",
+          "startingFromINR": 1328000
+        },
+        {
+          "id": "luxury-coach",
+          "vehicleType": "Bus",
+          "name": "Luxury Coach",
+          "startingFromINR": 1592500
+        },
+        {
+          "id": "school-bus",
+          "vehicleType": "Bus",
+          "name": "School & Institutional",
+          "startingFromINR": 850400
+        },
+        {
+          "id": "tourist-bus",
+          "vehicleType": "Bus",
+          "name": "Tourist & Staff Bus",
+          "startingFromINR": 984400
+        },
+        {
+          "id": "mini-bus",
+          "vehicleType": "Bus",
+          "name": "Mini & Special Coach",
+          "startingFromINR": 790000
+        },
+        {
+          "id": "closed-container",
+          "vehicleType": "Lorry",
+          "name": "Closed Container",
+          "startingFromINR": 435000
+        },
+        {
+          "id": "tipper-dumper",
+          "vehicleType": "Lorry",
+          "name": "Mining & Quarry Tipper",
+          "startingFromINR": 611000
+        },
+        {
+          "id": "refrigerated",
+          "vehicleType": "Lorry",
+          "name": "Refrigerated Cold-Chain",
+          "startingFromINR": 679000
+        },
+        {
+          "id": "flatbed-trailer",
+          "vehicleType": "Lorry",
+          "name": "Flatbed & Multi-Axle Trailer",
+          "startingFromINR": 346000
+        },
+        {
+          "id": "open-body",
+          "vehicleType": "Lorry",
+          "name": "Open Haulage & Cargo",
+          "startingFromINR": 315000
+        }
+      ],
+      "faqs": [
+        {
+          "id": "faq-byoc",
+          "question": "Can I use my own chassis?",
+          "answer": "Yes. Use our Bring Your Own Chassis (BYOC) workflow to register your existing OEM cowl or pre-owned VIN/chassis number, upload your RC copy, log condition notes, and invite verified Tamil Nadu workshops to quote directly on body fabrication."
+        },
+        {
+          "id": "faq-prices",
+          "question": "Are prices final?",
+          "answer": "Budget Planner figures and category bands are clearly labelled ESTIMATE using Tamil Nadu market rate cards and integer-paise calculation. Final binding prices only begin once a verified workshop issues a formal itemized quotation and you accept it."
+        },
+        {
+          "id": "faq-verification",
+          "question": "How are workshops verified?",
+          "answer": "Every listed Tamil Nadu builder undergoes GSTIN validation, physical bay capacity inspection, welding/paint booth machinery audit, and AIS-052/AIS-063 compliance checks by our VERIFIER team before receiving a VERIFIED badge."
+        },
+        {
+          "id": "faq-payments",
+          "question": "How do payments work?",
+          "answer": "Payments follow construction-stage escrow milestones (typically Advance, Blueprint & Material Procurement, Structural Frame QA, and Final PDI Delivery) processed via Razorpay with GST receipts and digital escrow release upon stage approval."
+        },
+        {
+          "id": "faq-changes",
+          "question": "What happens if I need modifications mid-build?",
+          "answer": "Once a design and quotation are locked, specifications become immutable to prevent unauthorized material substitutions. Any mid-build adjustment goes through a formal Change Request displaying exact INR cost and delivery day deltas before dual sign-off."
+        },
+        {
+          "id": "faq-timelines",
+          "question": "How long does body fabrication take across Karur and Namakkal?",
+          "answer": "Standard open cargo and container bodies complete in 18–28 days, AIS-063 school buses in 28–32 days, and 36-berth AC sleeper coaches in 40–48 days, tracked across all 14 shop-floor stages with photo evidence."
+        },
+        {
+          "id": "faq-compliance",
+          "question": "Do workshops provide Form 22A and AIS compliance documentation?",
+          "answer": "Yes. Accredited workshops upload AIS-052 / AIS-063 / CMVR body-builder compliance certificates, paint micron logs, and Form 22A into your Vehicle Document Vault prior to Stage 13 Customer PDI sign-off."
+        }
+      ],
+      "isDemo": true,
+      "_id": "6afc7a13ea131e584b5980e9",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T16:00:19.093Z",
+      "updatedAt": "2026-11-17T16:00:19.093Z"
+    }
+  ],
+  "reviews": [
+    {
+      "authorName": "Aravindhan Krishnamurthy",
+      "authorRole": "Managing Partner",
+      "organization": "Kovai Express Travels",
+      "district": "Coimbatore",
+      "rating": 5,
+      "quote": "Before CHASSISCRAFT, our Coimbatore–Chennai sleeper builds ran 12 days over schedule with opaque steel surcharges. Tracking 14 bay stages online kept delivery within 2 days across 4 coaches.",
+      "verifiedPurchase": false,
+      "isDemo": true,
+      "_id": "6afc7a13ea131e584b5980ea",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T16:00:19.098Z",
+      "updatedAt": "2026-11-17T16:00:19.098Z"
+    },
+    {
+      "authorName": "Dr. S. Raghavan",
+      "authorRole": "Transport Trustee",
+      "organization": "Bharath Vidyalaya Institutions",
+      "district": "Madurai",
+      "rating": 5,
+      "quote": "Normalized quote comparison immediately flagged missing AIS-063 emergency buzzers and CCTV wiring on a rival bid, saving our school trust ₹1.85L and 3 weeks of RTO follow-ups.",
+      "verifiedPurchase": false,
+      "isDemo": true,
+      "_id": "6afc7a13ea131e584b5980eb",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T16:00:19.099Z",
+      "updatedAt": "2026-11-17T16:00:19.099Z"
+    },
+    {
+      "authorName": "Selvakumar N.",
+      "authorRole": "Fleet Director",
+      "organization": "Kongu Cold-Chain Logistics",
+      "district": "Erode",
+      "rating": 4.8,
+      "quote": "Comparing 100mm PUF panel density and SS-304 lining quotes side-by-side gave our reefer fleet consistent temperature retention across 6 Namakkal-built containers.",
+      "verifiedPurchase": false,
+      "isDemo": true,
+      "_id": "6afc7a13ea131e584b5980ec",
+      "isDeleted": false,
+      "createdAt": "2026-11-17T16:00:19.100Z",
+      "updatedAt": "2026-11-17T16:00:19.100Z"
+    }
+  ],
+  "newsletterSubscribers": [],
+  "analyticsEvents": [],
+  "paintLiveries": []
+}
